@@ -1,0 +1,11 @@
+[
+  {
+    "scenario": "stationary_m4",
+    "algorithm": "Joint FTRL",
+    "learner_seed": 94,
+    "round": 420,
+    "expert": 7,
+    "cause": "weight must be positive and finite",
+    "recorded_actions": 419
+  }
+]

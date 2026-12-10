@@ -1,0 +1,176 @@
+{
+  "python": "3.12.7",
+  "numpy": "2.3.5",
+  "matplotlib": "3.11.1",
+  "algorithms": [
+    "Joint FTRL",
+    "LimitedAdvice",
+    "H-INF"
+  ],
+  "metrics": [
+    "predictor",
+    "set"
+  ],
+  "trajectory_axes": [
+    "replicate",
+    "algorithm",
+    "metric",
+    "round"
+  ],
+  "diagnostic_axes": [
+    "replicate",
+    "round"
+  ],
+  "learner_seed": "zero-based replicate index",
+  "matrix_seed": "matrix_seed_start + replicate for stationary scenarios",
+  "scenarios": [
+    {
+      "name": "same_group",
+      "title": "\u041f\u043e\u0441\u0442\u043e\u044f\u043d\u043d\u044b\u0435 \u043f\u043e\u0442\u0435\u0440\u0438, \u043b\u0443\u0447\u0448\u0438\u0435 \u0432 \u043e\u0434\u043d\u043e\u0439 \u0433\u0440\u0443\u043f\u043f\u0435",
+      "quota": 2,
+      "horizon": 256,
+      "repeats": 64,
+      "means": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "matrix_seed_start": null,
+      "switch_after": null,
+      "next_row": []
+    },
+    {
+      "name": "split_groups",
+      "title": "\u041f\u043e\u0441\u0442\u043e\u044f\u043d\u043d\u044b\u0435 \u043f\u043e\u0442\u0435\u0440\u0438, \u043b\u0443\u0447\u0448\u0438\u0435 \u0432 \u0440\u0430\u0437\u043d\u044b\u0445 \u0433\u0440\u0443\u043f\u043f\u0430\u0445",
+      "quota": 2,
+      "horizon": 256,
+      "repeats": 64,
+      "means": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "matrix_seed_start": null,
+      "switch_after": null,
+      "next_row": []
+    },
+    {
+      "name": "switch",
+      "title": "\u0421\u043c\u0435\u043d\u0430 \u043b\u0438\u0434\u0435\u0440\u0430 \u043f\u043e\u0441\u043b\u0435 128-\u0433\u043e \u0440\u0430\u0443\u043d\u0434\u0430",
+      "quota": 2,
+      "horizon": 512,
+      "repeats": 96,
+      "means": [
+        0.05,
+        0.8,
+        0.25,
+        0.8,
+        0.75,
+        0.5,
+        0.75,
+        0.6
+      ],
+      "matrix_seed_start": null,
+      "switch_after": 128,
+      "next_row": [
+        0.75,
+        0.65,
+        0.75,
+        0.6,
+        0.08,
+        0.4,
+        0.2,
+        0.8
+      ]
+    },
+    {
+      "name": "stationary_m1",
+      "title": "\u0421\u0442\u0430\u0446\u0438\u043e\u043d\u0430\u0440\u043d\u044b\u0435 \u043f\u043e\u0442\u0435\u0440\u0438 \u0411\u0435\u0440\u043d\u0443\u043b\u043b\u0438",
+      "quota": 1,
+      "horizon": 512,
+      "repeats": 96,
+      "means": [
+        0.1,
+        0.6,
+        0.35,
+        0.7,
+        0.17,
+        0.48,
+        0.27,
+        0.8
+      ],
+      "matrix_seed_start": 10000,
+      "switch_after": null,
+      "next_row": []
+    },
+    {
+      "name": "stationary_m2",
+      "title": "\u0421\u0442\u0430\u0446\u0438\u043e\u043d\u0430\u0440\u043d\u044b\u0435 \u043f\u043e\u0442\u0435\u0440\u0438 \u0411\u0435\u0440\u043d\u0443\u043b\u043b\u0438",
+      "quota": 2,
+      "horizon": 512,
+      "repeats": 96,
+      "means": [
+        0.1,
+        0.6,
+        0.35,
+        0.7,
+        0.17,
+        0.48,
+        0.27,
+        0.8
+      ],
+      "matrix_seed_start": 10000,
+      "switch_after": null,
+      "next_row": []
+    },
+    {
+      "name": "stationary_m4",
+      "title": "\u0421\u0442\u0430\u0446\u0438\u043e\u043d\u0430\u0440\u043d\u044b\u0435 \u043f\u043e\u0442\u0435\u0440\u0438 \u0411\u0435\u0440\u043d\u0443\u043b\u043b\u0438",
+      "quota": 4,
+      "horizon": 512,
+      "repeats": 96,
+      "means": [
+        0.1,
+        0.6,
+        0.35,
+        0.7,
+        0.17,
+        0.48,
+        0.27,
+        0.8
+      ],
+      "matrix_seed_start": 10000,
+      "switch_after": null,
+      "next_row": []
+    },
+    {
+      "name": "stationary_m8",
+      "title": "\u0421\u0442\u0430\u0446\u0438\u043e\u043d\u0430\u0440\u043d\u044b\u0435 \u043f\u043e\u0442\u0435\u0440\u0438 \u0411\u0435\u0440\u043d\u0443\u043b\u043b\u0438",
+      "quota": 8,
+      "horizon": 512,
+      "repeats": 96,
+      "means": [
+        0.1,
+        0.6,
+        0.35,
+        0.7,
+        0.17,
+        0.48,
+        0.27,
+        0.8
+      ],
+      "matrix_seed_start": 10000,
+      "switch_after": null,
+      "next_row": []
+    }
+  ],
+  "source_sha256": {
+    "fixed_loss.py": "1f57df771499f7f88dc9bb79b510678cf1015c0dfe98128c88a306944a4ab166",
+    "joint_ftrl.py": "64bb65078ddc6de6c526b8ef7d85b0563fc20d26d6acfb14bcb2aa9088554407",
+    "limited_advice.py": "ac90080fbfa0065ed3617d04ffe58dff3e2229d491f58eea7fa7f51209ec5323",
+    "h_inf.py": "a14978779f32d3dedaf9458399ef12d751204554da6f6b8fe4588bea87384f03",
+    "compare_regrets.py": "8ef4fc3d8e92216a4ec7bd8256a19a75636f1bc175da5a7cf63b1cde89157fe9"
+  }
+}
