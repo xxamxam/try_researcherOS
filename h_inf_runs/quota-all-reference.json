@@ -1,0 +1,37 @@
+{
+  "comparators": [
+    1,
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "regrets": {
+    "predictor_regret": [
+      "0",
+      "3/4",
+      "1/2"
+    ],
+    "set_regret": [
+      "0",
+      "0",
+      "0"
+    ],
+    "grouped_set_regret": [
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "max_errors": {
+    "predictor_regret": 0.0,
+    "set_regret": 0.0,
+    "grouped_set_regret": 0.0
+  }
+}

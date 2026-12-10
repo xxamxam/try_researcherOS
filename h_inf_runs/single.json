@@ -1,0 +1,86 @@
+{
+  "algorithm": "H-INF",
+  "rng": "random.Random (MT19937)",
+  "python_version": "3.13.3",
+  "seed": 17,
+  "losses": [
+    [
+      0.25
+    ],
+    [
+      0.75
+    ]
+  ],
+  "expert_count": 1,
+  "quota": 1,
+  "horizon": 2,
+  "groups": [
+    [
+      0
+    ]
+  ],
+  "parameters": {
+    "expert_scale": 3.1622776601683795,
+    "expert_power": 2,
+    "exploration": [
+      0.5
+    ],
+    "group_scale": 0.0,
+    "group_power": 0.0
+  },
+  "evaluation": {
+    "best_predictor": 0,
+    "best_set": [
+      0
+    ],
+    "best_grouped_set": [
+      0
+    ],
+    "predictor_regret": [
+      0.0,
+      0.0
+    ],
+    "set_regret": [
+      0.0,
+      0.0
+    ],
+    "grouped_set_regret": [
+      0.0,
+      0.0
+    ]
+  },
+  "history": [
+    {
+      "round": 1,
+      "experts": [
+        0
+      ],
+      "predictor": 0,
+      "feedback": [
+        [
+          0,
+          0.25
+        ]
+      ],
+      "predictor_regret": 0.0,
+      "set_regret": 0.0,
+      "grouped_set_regret": 0.0
+    },
+    {
+      "round": 2,
+      "experts": [
+        0
+      ],
+      "predictor": 0,
+      "feedback": [
+        [
+          0,
+          0.75
+        ]
+      ],
+      "predictor_regret": 0.0,
+      "set_regret": 0.0,
+      "grouped_set_regret": 0.0
+    }
+  ]
+}

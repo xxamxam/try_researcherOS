@@ -1,0 +1,156 @@
+{
+  "algorithm": "H-INF",
+  "rng": "random.Random (MT19937)",
+  "python_version": "3.13.3",
+  "seed": 17,
+  "losses": [
+    [
+      0,
+      0.5,
+      1
+    ],
+    [
+      0.625,
+      0.125,
+      0.875
+    ],
+    [
+      0.875,
+      0.25,
+      0
+    ]
+  ],
+  "expert_count": 3,
+  "quota": 3,
+  "horizon": 3,
+  "groups": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "parameters": {
+    "expert_scale": 3.872983346207417,
+    "expert_power": 2,
+    "exploration": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "group_scale": 3.2677991746516533,
+    "group_power": 3.295836866004329
+  },
+  "evaluation": {
+    "best_predictor": 1,
+    "best_set": [
+      0,
+      1,
+      2
+    ],
+    "best_grouped_set": [
+      0,
+      1,
+      2
+    ],
+    "predictor_regret": [
+      0.0,
+      0.75,
+      0.5
+    ],
+    "set_regret": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "grouped_set_regret": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "history": [
+    {
+      "round": 1,
+      "experts": [
+        0,
+        1,
+        2
+      ],
+      "predictor": 1,
+      "feedback": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "predictor_regret": 0.0,
+      "set_regret": 0.0,
+      "grouped_set_regret": 0.0
+    },
+    {
+      "round": 2,
+      "experts": [
+        0,
+        1,
+        2
+      ],
+      "predictor": 2,
+      "feedback": [
+        [
+          0,
+          0.625
+        ],
+        [
+          1,
+          0.125
+        ],
+        [
+          2,
+          0.875
+        ]
+      ],
+      "predictor_regret": 0.75,
+      "set_regret": 0.0,
+      "grouped_set_regret": 0.0
+    },
+    {
+      "round": 3,
+      "experts": [
+        0,
+        1,
+        2
+      ],
+      "predictor": 2,
+      "feedback": [
+        [
+          0,
+          0.875
+        ],
+        [
+          1,
+          0.25
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "predictor_regret": 0.5,
+      "set_regret": 0.0,
+      "grouped_set_regret": 0.0
+    }
+  ]
+}

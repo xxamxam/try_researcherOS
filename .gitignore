@@ -1,0 +1,6 @@
+koi-structure/
+.koi-sync-worktree/
+.koi-sync-bootstrap/
+/koi-research
+__pycache__/
+.graymatter/
