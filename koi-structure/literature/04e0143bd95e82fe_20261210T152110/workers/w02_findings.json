@@ -1,0 +1,25 @@
+{
+  "worker_id": "w02",
+  "findings": [
+    {
+      "paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "paper_url": "https://proceedings.mlr.press/v32/seldin14.html",
+      "answer": "With an externally supplied budget of M_t queries, the learner follows one queried expert and observes only the queried experts’ losses in [0,1], obtaining expected regret at most 2√(N ln(N) Σ_t 1/M_t) against the best fixed expert in hindsight under an oblivious adversary. In the paid-observation variant, the learner can query any subset, including the empty set, and can omit the played arm. Observation charges count toward regret against the best fixed arm’s cumulative loss. The transferable idea is to separate the choice of who acts from the choice of whose loss to observe, but the guarantees use fixed loss sequences and therefore leave open how to allocate training resources when that allocation changes experts’ future performance.",
+      "solution_summary": "Both algorithms sample the acting expert or arm using exponential weights and update those weights with inverse-probability loss estimates, with Algorithm 1 querying M_t−1 additional experts uniformly without replacement and Algorithm 2 querying arms with probabilities based on their play weights and observation costs.",
+      "quotes": [
+        {
+          "text": "the number of observations is chosen by the algorithm and it may be equal to zero.",
+          "why": "This establishes that the paid-observation learner controls how much feedback to acquire on each round and can skip feedback altogether.",
+          "locator": "Section 2.2, PDF page 4, paragraph immediately after the formal game definition"
+        }
+      ],
+      "evidence_url": "https://proceedings.mlr.press/v32/seldin14.pdf",
+      "inspected_sections": [
+        "Section 2.1, formal game and regret definitions, Algorithm 1, and Theorems 1–2",
+        "Section 2.2, formal game and cost-sensitive regret definitions, Algorithm 2, and Theorem 3",
+        "Section 3.1, proof of Theorem 1, including the loss estimator’s unbiasedness and second-moment calculation"
+      ]
+    }
+  ],
+  "agent_id": "agent-0c58c7a5073e41718ee82781f38efc78"
+}

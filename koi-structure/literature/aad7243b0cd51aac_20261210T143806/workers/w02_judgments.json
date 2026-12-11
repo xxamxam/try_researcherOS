@@ -1,0 +1,19 @@
+{
+  "worker_id": "w02",
+  "judgments": [
+    {
+      "their_paper_title": "Regret in Online Combinatorial Optimization",
+      "my_paper_title": "Multi-armed Bandit with Additional Observations",
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "Both observe M coordinates per round. OSMD samples a feasible set, pays its summed loss, and competes with the best fixed feasible set. H-INF samples one arm per fixed group and plays a single candidate, whose reward is compared with the best fixed arm in expectation. Averaging the local bounds in Eq. (21) gives observed-set regret O(√(NT/M)) against sets with exactly one arm per group. Regret can be linear against unrestricted size-M sets. Eq. (22) benchmarks the played arm against a fixed group's changing candidates. [§4.3](https://alinlab.kaist.ac.kr/resource/Multi_armed_Bandit_with_Additional_Observations.pdf#page=14)"
+    },
+    {
+      "their_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "my_paper_title": "Multi-armed Bandit with Additional Observations",
+      "similar": true,
+      "confidence": 0.97,
+      "rationale": "Both score one action against the best fixed individual action and observe M outcomes including that action. The extra feedback improves learning for the single-action decision. Limited Advice draws the played expert by exponential weights and fills the quota uniformly without replacement. H-INF allocates one observation to each fixed group through local bandit learners and uses full-information INF to choose which group's candidate to play. This allocation gives H-INF a restricted observed-set bound and sharper single-action regret, with a guarantee against an adversary that can react to past rounds. [§2](https://alinlab.kaist.ac.kr/resource/Multi_armed_Bandit_with_Additional_Observations.pdf#page=5), [§§4.2–4.3](https://alinlab.kaist.ac.kr/resource/Multi_armed_Bandit_with_Additional_Observations.pdf#page=13)"
+    }
+  ]
+}

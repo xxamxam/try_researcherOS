@@ -1,0 +1,26 @@
+{
+  "worker_id": "w03",
+  "findings": [
+    {
+      "paper_title": "Regret in Online Combinatorial Optimization",
+      "paper_url": "https://arxiv.org/abs/1204.4710",
+      "answer": "The learner selects one feasible subset of m out of d coordinates per round, incurs the sum of their bounded adversarial losses, and is compared with the fixed subset that minimizes expected cumulative loss on the same loss sequence. Over n rounds, observing each selected coordinate’s loss gives a worst-case minimax regret order of √(mdn), while observing only their sum gives a lower bound of order m√(dn) for n ≥ d ≥ 2m. For budgeted experts, the transferable idea is to use randomized inclusion probabilities to estimate separately observed losses under an additive loss model. A separate choice of which expert acts and changes to experts’ future performance caused by training require their own analysis.",
+      "solution_summary": "Online Stochastic Mirror Descent samples a feasible subset with prescribed inclusion probabilities, divides each observed coordinate loss by its inclusion probability, takes a mirror descent step in dual space using the resulting unbiased estimates, and projects back onto the convex hull of feasible subsets.",
+      "quotes": [
+        {
+          "text": "the delays of each edge on the chosen path, or only the total delay of the chosen path.",
+          "why": "The shortest-path example illustrates the distinction between observing each selected component’s loss and observing only the aggregate loss of the chosen action.",
+          "locator": "arXiv PDF p. 3, §1.1, online shortest path example"
+        }
+      ],
+      "evidence_url": "https://arxiv.org/pdf/1204.4710",
+      "inspected_sections": [
+        "§1, pp. 2–3, including footnote 1 and Figure 1 (fixed-action comparator and three feedback regimes, including observation of the entire loss vector under full information)",
+        "§2.2, pp. 8–9, Theorem 2 and Figure 3 (mirror descent update and unbiased-estimate requirement)",
+        "§3, pp. 10–13, equation (6) and Theorem 4 (semi-bandit estimator and regret bound)",
+        "§4, pp. 13–14, Theorem 5 (aggregate-feedback lower bound)"
+      ]
+    }
+  ],
+  "agent_id": "agent-ada734d15d3f4ffb893e6a220e2a889b"
+}

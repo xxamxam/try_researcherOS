@@ -1,0 +1,28 @@
+{
+  "worker_id": "w03",
+  "judgments": [
+    {
+      "their_paper_title": "Multi-armed Bandit with Additional Observations",
+      "my_paper_title": "Regret in Online Combinatorial Optimization",
+      "similar": false,
+      "confidence": 0.96,
+      "rationale": "Both papers use feedback from several components in a round, but they allocate and use it differently. KL-UCB-AO uses empirical rewards and confidence bounds to allocate extra observations from a budget that can carry forward. H-INF samples one candidate per group and uses a separate learner to decide which candidate acts. OSMD samples one feasible subset, incurs the sum of its coordinate losses, and uses inverse inclusion probabilities to estimate losses for a mirror descent update. Additional observations supply reward samples without training the arms. Its comparator is the best fixed arm by expected reward, with observation costs charged to the learner, while OSMD compares with the best fixed feasible subset by expected cumulative loss. [Audibert et al., §§1 and 3](https://arxiv.org/pdf/1204.4710)"
+    },
+    {
+      "their_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "my_paper_title": "Regret in Online Combinatorial Optimization",
+      "similar": true,
+      "confidence": 0.99,
+      "rationale": "Both papers use the same estimation mechanism. They sample a set of components to observe, divide each observed loss by its marginal observation probability, and feed the resulting estimates into an online weight update. The limited-advice and paid-observation algorithms use exponential weights to select one actor and can observe other components. OSMD uses mirror descent over feasible subsets, and the same subset determines both the additive loss and which coordinates are observed. The comparator is a fixed expert or arm in the former and a fixed feasible subset in the latter. The estimator transfers to randomized loss observation, but neither guarantee accounts for training that changes an expert’s future losses. [Audibert et al., §3, equation (6)](https://arxiv.org/pdf/1204.4710#page=10)"
+    },
+    {
+      "their_paper_title": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+      "my_paper_title": "Regret in Online Combinatorial Optimization",
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "Both papers observe individual losses for a selected subset, but the subset serves a different purpose. M-LCB uses observed training losses and known expert regret bounds to choose whom to train, then uses an upper confidence bound to choose one expert to deploy. Training changes the experts’ future predictions. OSMD samples a subset that jointly incurs additive adversarial loss and uses inverse inclusion probabilities to update only the learner’s selection rule. M-LCB compares with the lowest expected loss attainable by a fixed decision in any expert’s class under i.i.d. outcomes. OSMD compares with the best fixed feasible subset on the loss sequence. The shared feedback format alone gives no shared training allocation rule. [Audibert et al., §§1 and 3](https://arxiv.org/pdf/1204.4710)"
+    }
+  ],
+  "agent_id": "agent-7565d5882f064b1b8509ecc6ef80aeae",
+  "extraction_agent_id": "agent-ada734d15d3f4ffb893e6a220e2a889b"
+}

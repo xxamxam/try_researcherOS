@@ -1,0 +1,1794 @@
+{
+  "same_group": {
+    "attempts": 320,
+    "matched": 62,
+    "phases": {
+      "fixed": {
+        "step": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "time": {
+        "step": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "adaptive": {
+        "step": {
+          "expected": 16131,
+          "checked": 16131,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 16129,
+          "checked": 16129,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 16129,
+          "checked": 16129,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 16129,
+          "checked": 16129,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 16129,
+          "checked": 16129,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 16129,
+          "checked": 16129,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "limited": {
+        "action": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "hinf": {
+        "action": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      }
+    },
+    "checks": {
+      "fixed": {
+        "step": 16384,
+        "probabilities": 16384,
+        "action": 16384,
+        "observations": 16384,
+        "update_q": 16384
+      },
+      "time": {
+        "step": 16384,
+        "probabilities": 16384,
+        "action": 16384,
+        "observations": 16384,
+        "update_q": 16384
+      },
+      "adaptive": {
+        "step": 16131,
+        "probabilities": 16129,
+        "action": 16129,
+        "observations": 16129,
+        "update_q": 16129
+      },
+      "limited": {
+        "action": 16384,
+        "observations": 16384
+      },
+      "hinf": {
+        "action": 16384,
+        "observations": 16384
+      }
+    },
+    "violations": 0
+  },
+  "split_groups": {
+    "attempts": 320,
+    "matched": 64,
+    "phases": {
+      "fixed": {
+        "step": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "time": {
+        "step": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "adaptive": {
+        "step": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "limited": {
+        "action": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "hinf": {
+        "action": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 16384,
+          "checked": 16384,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      }
+    },
+    "checks": {
+      "fixed": {
+        "step": 16384,
+        "probabilities": 16384,
+        "action": 16384,
+        "observations": 16384,
+        "update_q": 16384
+      },
+      "time": {
+        "step": 16384,
+        "probabilities": 16384,
+        "action": 16384,
+        "observations": 16384,
+        "update_q": 16384
+      },
+      "adaptive": {
+        "step": 16384,
+        "probabilities": 16384,
+        "action": 16384,
+        "observations": 16384,
+        "update_q": 16384
+      },
+      "limited": {
+        "action": 16384,
+        "observations": 16384
+      },
+      "hinf": {
+        "action": 16384,
+        "observations": 16384
+      }
+    },
+    "violations": 0
+  },
+  "switch": {
+    "attempts": 480,
+    "matched": 95,
+    "phases": {
+      "fixed": {
+        "step": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "time": {
+        "step": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "adaptive": {
+        "step": {
+          "expected": 49135,
+          "checked": 49135,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 49134,
+          "checked": 49134,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 49134,
+          "checked": 49134,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49134,
+          "checked": 49134,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49134,
+          "checked": 49134,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49134,
+          "checked": 49134,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "limited": {
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "hinf": {
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      }
+    },
+    "checks": {
+      "fixed": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "time": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "adaptive": {
+        "step": 49135,
+        "probabilities": 49134,
+        "action": 49134,
+        "observations": 49134,
+        "update_q": 49134
+      },
+      "limited": {
+        "action": 49152,
+        "observations": 49152
+      },
+      "hinf": {
+        "action": 49152,
+        "observations": 49152
+      }
+    },
+    "violations": 0
+  },
+  "stationary_m1": {
+    "attempts": 480,
+    "matched": 95,
+    "phases": {
+      "fixed": {
+        "step": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "time": {
+        "step": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "adaptive": {
+        "step": {
+          "expected": 48658,
+          "checked": 48658,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 48657,
+          "checked": 48657,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 48657,
+          "checked": 48657,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 48657,
+          "checked": 48657,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 48657,
+          "checked": 48657,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 48657,
+          "checked": 48657,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "limited": {
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "hinf": {
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      }
+    },
+    "checks": {
+      "fixed": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "time": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "adaptive": {
+        "step": 48658,
+        "probabilities": 48657,
+        "action": 48657,
+        "observations": 48657,
+        "update_q": 48657
+      },
+      "limited": {
+        "action": 49152,
+        "observations": 49152
+      },
+      "hinf": {
+        "action": 49152,
+        "observations": 49152
+      }
+    },
+    "violations": 0
+  },
+  "stationary_m2": {
+    "attempts": 480,
+    "matched": 96,
+    "phases": {
+      "fixed": {
+        "step": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "time": {
+        "step": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "adaptive": {
+        "step": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "limited": {
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "hinf": {
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      }
+    },
+    "checks": {
+      "fixed": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "time": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "adaptive": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "limited": {
+        "action": 49152,
+        "observations": 49152
+      },
+      "hinf": {
+        "action": 49152,
+        "observations": 49152
+      }
+    },
+    "violations": 0
+  },
+  "stationary_m4": {
+    "attempts": 480,
+    "matched": 95,
+    "phases": {
+      "fixed": {
+        "step": {
+          "expected": 49060,
+          "checked": 49060,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 49059,
+          "checked": 49059,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 49059,
+          "checked": 49059,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49059,
+          "checked": 49059,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49059,
+          "checked": 49059,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49059,
+          "checked": 49059,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "time": {
+        "step": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "adaptive": {
+        "step": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "limited": {
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "hinf": {
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      }
+    },
+    "checks": {
+      "fixed": {
+        "step": 49060,
+        "probabilities": 49059,
+        "action": 49059,
+        "observations": 49059,
+        "update_q": 49059
+      },
+      "time": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "adaptive": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "limited": {
+        "action": 49152,
+        "observations": 49152
+      },
+      "hinf": {
+        "action": 49152,
+        "observations": 49152
+      }
+    },
+    "violations": 0
+  },
+  "stationary_m8": {
+    "attempts": 480,
+    "matched": 96,
+    "phases": {
+      "fixed": {
+        "step": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "time": {
+        "step": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "adaptive": {
+        "step": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "probabilities": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "limited": {
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      },
+      "hinf": {
+        "action": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "observations": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_started": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        },
+        "update_succeeded": {
+          "expected": 49152,
+          "checked": 49152,
+          "missing": 0,
+          "extra": 0,
+          "duplicates": 0,
+          "violations": 0
+        }
+      }
+    },
+    "checks": {
+      "fixed": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "time": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "adaptive": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "limited": {
+        "action": 49152,
+        "observations": 49152
+      },
+      "hinf": {
+        "action": 49152,
+        "observations": 49152
+      }
+    },
+    "violations": 0
+  }
+}

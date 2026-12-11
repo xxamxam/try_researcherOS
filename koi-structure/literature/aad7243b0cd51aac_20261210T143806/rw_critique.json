@@ -1,0 +1,86 @@
+{
+  "backend": "multi_agent",
+  "rounds": [
+    {
+      "round": 1,
+      "backend": "codex",
+      "agent_id": "agent-1eaf7cf12ac24995a9c38753eb54f906",
+      "answers_question": true,
+      "score": 88,
+      "summary": "The draft answers the central question and uses continuous survey prose with numeric citations. The three regret rates and theorem numbers check out. It correctly identifies H-INF’s same-run guarantee against the partition-restricted set comparator and distinguishes that comparator from the best of all M-sets. The feedback descriptions and the attribution of the derived guarantee need more precision.",
+      "gaps": [
+        "The draft leaves implicit that [2] observes the outcome and can evaluate every queried expert’s loss, and that [3] observes each chosen coordinate’s loss under semi-bandit feedback.",
+        "The simultaneous-regret paragraph covers 1 < M < N and leaves the endpoint cases unstated."
+      ],
+      "comments": [
+        {
+          "severity": "moderate",
+          "issue": "The H-INF set bound follows from applying the within-group argument of Eq. (21) to every group. Eq. (22) controls the top-layer predictor. Theorem 4.1 states the played-arm guarantee. [Yun et al., §4.3](https://alinlab.kaist.ac.kr/resource/Multi_armed_Bandit_with_Additional_Observations.pdf#page=14)",
+          "fix": "Label the set guarantee a same-run corollary of Eq. (21). Sum the within-group bounds, then divide by M to obtain O(√((N/M)T)) for the average loss. Define the comparator as the fixed one-arm-per-group set minimizing expected cumulative loss."
+        },
+        {
+          "severity": "moderate",
+          "issue": "The shared opening compresses a meaningful distinction in the predictor comparators. [2] uses the best fixed expert in hindsight on an oblivious loss sequence. [1] chooses the fixed arm by its expected cumulative reward under the adaptive adversary. [Seldin et al., §2.1](https://proceedings.mlr.press/v32/seldin14.pdf#page=3) and [Yun et al., §2](https://alinlab.kaist.ac.kr/resource/Multi_armed_Bandit_with_Additional_Observations.pdf#page=5)",
+          "fix": "State each comparator separately. For [2], say that the forecaster samples the additional experts uniformly without replacement and uses the revealed outcome to compute the queried experts’ losses. For [1], say that H-INF observes every candidate’s reward and incurs the played arm’s loss after converting reward X to loss 1 − X."
+        },
+        {
+          "severity": "minor",
+          "issue": "The OSMD average-loss bound is correct, but the draft does not explicitly show the normalization or say when the comparator ranges over all M-sets. [Audibert et al., §§1 and 3, Theorem 3.2](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/01/MOR_ABL.pdf#page=9)",
+          "fix": "State that semi-bandit feedback reveals the individual losses of the selected coordinates. Show that dividing both the learner’s and the fixed comparator’s sum losses by M leaves the minimizing set unchanged and gives R_avg = R_sum/M ≤ 2√(2(N/M)T). The comparator ranges over all M-sets when all are feasible."
+        },
+        {
+          "severity": "minor",
+          "issue": "The joint conclusion is stated only for interior quotas, although the question specifies a fixed quota without excluding the endpoints.",
+          "fix": "Add that for [1] and [2] at M = 1, the observed singleton and the played choice coincide, so the two regrets agree. At M = N, the observed set is always the full set, so its regret is zero and the predictor bound still applies."
+        }
+      ],
+      "pass": true
+    },
+    {
+      "round": 2,
+      "backend": "codex",
+      "agent_id": "agent-d3c9f26ef8244b6292fbcc3a06744ca7",
+      "answers_question": true,
+      "score": 96,
+      "summary": "The revision addresses all substantive round 1 comments. Its three paragraphs compare the selection and feedback protocols, the losses and comparators, and the guarantees available on a single run. The cited regret bounds, theorem numbers, and sum-to-average normalization are correct. The simultaneous-regret conclusion correctly covers both quota endpoints and identifies H-INF’s joint expected guarantee for interior quotas as a corollary of the within-group analysis, with the set comparator restricted to one arm per group. [Yun et al., Theorem 4.1 and §4.3](https://alinlab.kaist.ac.kr/resource/Multi_armed_Bandit_with_Additional_Observations.pdf#page=13), [Seldin et al., §2.1 and Theorem 1](https://proceedings.mlr.press/v32/seldin14.pdf#page=3), [Audibert et al., journal Theorem 3.2](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/01/MOR_ABL.pdf#page=9), [arXiv Theorem 4](https://arxiv.org/pdf/1204.4710#page=12).",
+      "gaps": [
+        "The joint-regret paragraph leaves the paper-specific reasons for the single-objective guarantees in [2] and [3] implicit."
+      ],
+      "comments": [
+        {
+          "severity": "minor",
+          "issue": "The reader has to infer why [2] and [3] lack a joint guarantee. Theorem 1 in [2] bounds the loss of the followed expert, while the action in [3] is the entire set. [Seldin et al., §2.1](https://proceedings.mlr.press/v32/seldin14.pdf#page=3), [Audibert et al., §1](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/01/MOR_ABL.pdf#page=2).",
+          "fix": "Add one sentence stating that [2] bounds predictor regret alone and [3] bounds set regret alone, with no separately selected predictor in the semi-bandit protocol."
+        },
+        {
+          "severity": "minor",
+          "issue": "The loss description for [2] identifies whose loss is incurred and how it is observed, but leaves the bounded outcome-based loss function implicit. [Seldin et al., §2.1](https://proceedings.mlr.press/v32/seldin14.pdf#page=3).",
+          "fix": "State that expert h’s round-t loss is ℓ(ξᵗʰ, yₜ) in [0,1], where ξᵗʰ is its advice and yₜ is the revealed outcome. The learner incurs this loss for the followed expert."
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "revisions": [
+    {
+      "after_round": 1,
+      "backend": "codex",
+      "agent_id": "agent-1daf4cb6909c4c6681aab5c14a7d0c5b",
+      "addressed": [
+        "Specified what each algorithm selects and observes, including Seldin’s outcome-based loss feedback and Audibert’s coordinate-level semi-bandit feedback.",
+        "Distinguished Yun’s comparator based on expected cumulative loss under an adaptive adversary from Seldin’s best fixed expert in hindsight under an oblivious adversary.",
+        "Stated the fixed-quota bounds and showed how dividing both OSMD losses by M preserves the comparator and rescales regret.",
+        "Derived H-INF’s partition-restricted same-run bound from Eq. (21), identified its comparator, and stated the separate role of Eq. (22).",
+        "Stated the unrestricted same-run conclusion for interior quotas and covered both endpoint quotas."
+      ]
+    },
+    {
+      "after_round": 2,
+      "backend": "orchestrator",
+      "addressed": [
+        "Explicitly stated which objective each of Seldin et al. and Audibert et al. bounds in the simultaneous-regret paragraph.",
+        "Gave the bounded outcome-based loss for each queried expert and specified which loss the learner incurs."
+      ]
+    }
+  ]
+}

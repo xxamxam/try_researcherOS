@@ -1,0 +1,27 @@
+{
+  "worker_id": "w04",
+  "findings": [
+    {
+      "paper_title": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+      "paper_url": "https://arxiv.org/abs/2510.22654",
+      "answer": "The paper separates deployment from training: one expert supplies the deployed decision, up to M of K experts receive updates, and the realized loss of each expert selected for training must be available even when that expert is not deployed. Under i.i.d. outcomes, losses bounded in [0,1], and known anytime expert regret bounds of order n^α up to logarithmic factors after n updates, M-LCB achieves anytime high-probability regret of order √(KT/M) + (K/M)^(1−α)T^α up to logarithmic factors, measured against T times the lowest expected loss attainable by a fixed decision in any expert’s class. The same allocation rule extends to a multiple-play benchmark against the best M experts by their optimal expected losses, while transfer to settings with only deployed-action feedback would require estimation whose formal analysis the paper leaves open.",
+      "solution_summary": "M-LCB builds confidence bounds from observed training losses and the experts’ known regret bounds, trains the M experts with the smallest lower bounds, and deploys a smoothed decision from the selected expert with the smallest upper bound.",
+      "quotes": [
+        {
+          "text": "Experts update their internal parameters based solely on their own prediction loss",
+          "why": "This identifies the feedback used for each expert’s update. The protocol separately specifies that the loss must be available for every expert selected for training, including those whose advice is not deployed.",
+          "locator": "§2.1, third paragraph, immediately before the protocol box"
+        }
+      ],
+      "evidence_url": "https://arxiv.org/html/2510.22654v3",
+      "inspected_sections": [
+        "§1.1 and Table 1, related work on model selection, limited advice, and multiple-play bandits",
+        "§§2.1–2.4, training protocol, feedback availability, stochastic assumptions, and regret comparator in Eqs. (1)–(2)",
+        "§3, Definition 1, Assumption 3, and Algorithm 1",
+        "§4, Theorem 1, and §§4.1–4.2, top-M comparator and comparison with neighboring settings",
+        "Appendix §§A.2–A.3, sampled-action feedback for trained bandit experts and limits of off-policy estimation"
+      ]
+    }
+  ],
+  "agent_id": "agent-cd1dbb427c9d43d19e6ac9087d075fba"
+}

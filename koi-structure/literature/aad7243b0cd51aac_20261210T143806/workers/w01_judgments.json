@@ -1,0 +1,19 @@
+{
+  "worker_id": "w01",
+  "judgments": [
+    {
+      "their_paper_title": "Multi-armed Bandit with Additional Observations",
+      "my_paper_title": "Regret in Online Combinatorial Optimization",
+      "similar": true,
+      "confidence": 0.96,
+      "rationale": "Both algorithms adaptively select M components each round, observe every selected component's loss, and use that feedback to update future selections. H-INF allocates one observation per fixed group and uses a second layer to choose the single scored arm, benchmarked against the best fixed arm. Its first layer also controls average observed-set regret against fixed sets with one arm per group. OSMD scores the sum over the selected set and competes against the best fixed feasible set."
+    },
+    {
+      "their_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "my_paper_title": "Regret in Online Combinatorial Optimization",
+      "similar": false,
+      "confidence": 0.91,
+      "rationale": "Both algorithms observe M individual losses and use them to estimate losses for future updates. Algorithm 1 scores one adaptively drawn expert against the best fixed expert and fills the remaining M−1 observation slots uniformly without replacement. OSMD adaptively samples the entire feasible set, scores the sum of its losses, and competes against the best fixed feasible set. The uniform allocation of extra queries can yield linear observed-set regret even after averaging over the queried experts."
+    }
+  ]
+}

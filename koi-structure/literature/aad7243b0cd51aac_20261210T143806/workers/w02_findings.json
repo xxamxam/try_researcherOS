@@ -1,0 +1,40 @@
+{
+  "worker_id": "w02",
+  "findings": [
+    {
+      "paper_title": "Multi-armed Bandit with Additional Observations",
+      "paper_url": "https://doi.org/10.1145/3179416",
+      "answer": "H-INF observes one sampled arm from each of M fixed groups and plays one of those M arms. Theorem 4.1 bounds expected regret against the best fixed single arm by O(max{√(NT/M), √(T log N)}). On the same trajectory, the §4.3 analysis also implies an averaged observed-set guarantee against fixed sets with exactly one arm per group, while H-INF can incur linear observed-set regret against an unrestricted size-M comparator.",
+      "solution_summary": "Layer 1 runs a bandit INF instance in each group and receives feedback for its candidate every round. Layer 2 runs full-information INF over the M groups, using each group’s current candidate reward as its reward. The proof combines the within-group bound for the group containing the best fixed arm with the upper-layer regret against the best fixed group’s sequence of candidates.",
+      "quotes": [
+        {
+          "text": "before the decision maker selects the observed arms",
+          "why": "§2 specifies when the non-oblivious adversary must choose the current rewards."
+        },
+        {
+          "text": "Play the candidate arm of",
+          "why": "H-INF pseudocode, Step 8, identifies the single played arm as the candidate from the sampled group."
+        },
+        {
+          "text": "the reward of the candidate arm",
+          "why": "§4.3 defines the group reward as a single candidate reward, which identifies what the comparator in Eq. (22) earns."
+        }
+      ],
+      "source_sections": [
+        "§2, protocol and regret definition, pp. 13:4–13:5. https://alinlab.kaist.ac.kr/resource/Multi_armed_Bandit_with_Additional_Observations.pdf#page=5",
+        "H-INF pseudocode, initialization and Steps 1–8, p. 13:11. https://alinlab.kaist.ac.kr/resource/Multi_armed_Bandit_with_Additional_Observations.pdf#page=11",
+        "§4.1, Eqs. (16)–(18) and footnotes 4–5, p. 13:12. https://alinlab.kaist.ac.kr/resource/Multi_armed_Bandit_with_Additional_Observations.pdf#page=12",
+        "§4.2, Theorem 4.1 and Eq. (19), p. 13:13. https://alinlab.kaist.ac.kr/resource/Multi_armed_Bandit_with_Additional_Observations.pdf#page=13",
+        "§4.3, Eqs. (20)–(22) and footnote 6, p. 13:14. https://alinlab.kaist.ac.kr/resource/Multi_armed_Bandit_with_Additional_Observations.pdf#page=14"
+      ],
+      "details": {
+        "hypotheses_and_feedback": "Theorem 4.1 applies for every integer T ≥ 1, with M ∈ {1,…,N}, a cumulative budget b(t) = (M−1)t, and observation cost c = 0. Rewards X_a(t) ∈ [0,1] may depend on past decisions, and the adversary sets the current reward vector before the learner selects O_t. The general budget permits saving observations, and H-INF uses exactly M observations per round including its played arm. It fixes a partition G_1,…,G_M of sizes ⌊N/M⌋ or ⌈N/M⌉, draws c_{i,t} ∈ G_i at Layer 1 and a group index I_t at Layer 2, plays A_t = c_{I_t,t}, and observes all rewards in O_t = {c_{1,t},…,c_{M,t}} at round end. Only X_{A_t}(t) is earned. [§2, §4.1, H-INF pseudocode, §4.2]",
+        "loss_comparator_and_upper_bound": "At c = 0 the paper’s Eq. (20) writes R(T) = max_a E[∑_t X_a(t)] − E[∑_t X_{A_t}(t)]. With ℓ_a(t) = 1−X_a(t), this is E[∑_t ℓ_{A_t}(t)] − min_a E[∑_t ℓ_a(t)]. The comparator is one fixed arm, with the maximum taken outside the expectation over rewards and learner randomization. Theorem 4.1, Eq. (19), gives O(max{√(NT/M), √(T log N)}), stated as O(√(NT/M)) for M ≤ N/log N and O(√(T log N)) otherwise. The proof gives the finer upper bound O(√(NT/M) + √(T log M)). The upper bounds have no explicit numerical regret constants. Footnote 6 states that the INF results used in the proof assume known T and that doubling preserves the order for unknown T. [§2, §§4.2–4.3, Eqs. (19)–(22)]",
+        "internal_group_guarantees": "Write X_{G_i}(t) = X_{c_{i,t}}(t). If G* contains an arm maximizing E[∑_t X_a(t)], Eq. (21) gives max_{a∈G*} E[∑_t X_a(t)] − E[∑_t X_{G*}(t)] = O(√(⌈N/M⌉T)). The same Layer 1 argument applies to each fixed G_i, yielding a one-sided upper bound O(√(|G_i|T)). Eq. (22) gives max_i E[∑_t X_{G_i}(t)] − E[∑_t X_{A_t}(t)] = O(√(T log M)). The upper-layer comparator fixes a group index and uses that group’s potentially changing candidate on the actual trajectory. Eq. (20) adds the nonnegative gap between the best group by candidate rewards and G*, then the proof combines Eqs. (21) and (22). [§4.3, Eqs. (20)–(22)]",
+        "simultaneous_observed_set_regret": "A derived consequence of the Layer 1 analysis is simultaneous played-arm and observed-set regret against the restricted family F = {S : |S∩G_i| = 1 for every i}. For summed set loss L_t(S) = ∑_{a∈S} ℓ_a(t), the regret E[∑_t L_t(O_t)] − min_{S∈F} E[∑_t L_t(S)] decomposes into the M within-group regrets and is upper-bounded by O(∑_i √(|G_i|T)) ⊆ O(√(MNT)). Dividing by M gives O(√(NT/M)) for averaged set loss. The paper states Eq. (21) for G* and does not state this restricted-set result as a separate theorem. An unrestricted size-M comparator can take several arms from one group. For example, with N = 4 and M = 2, assign reward 1 every round to both arms in one group and 0 to both arms in the other. H-INF then observes total reward 1 per round and the best fixed pair earns 2, giving observed-set loss regret T for the sum and T/2 for the average. This example follows from the fixed partition and is not a lower bound stated in the paper. [H-INF pseudocode, §4.2, §4.3 Eq. (21)]",
+        "nearby_lower_bounds": "For the played-arm regret, §4.1 cites [31] in Eq. (16): inf_algorithm sup_oblivious-adversary R(T) ≥ 0.03√(NT/M) for T ≥ 3N/(16M). Eq. (17), cited from the full-information expert problem [10], states inf_algorithm sup_adversary limsup_{T→∞} R(T)/√(T log N/2) ≥ 1. Combining them, Eq. (18) states that for any algorithm, sup_adversary limsup_{T→∞} R(T)/max{√(NT/M), √(T log N)} ≥ 0.03. These are the lower bounds quoted by the paper, with the horizon threshold in Eq. (16) and the asymptotic quantifiers in Eqs. (17)–(18).",
+        "glossary": "Both specified glossary paths were checked and were absent. The supplied empty snapshots yielded no substitutions."
+      }
+    }
+  ]
+}

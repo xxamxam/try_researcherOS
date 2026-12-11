@@ -1,0 +1,179 @@
+{
+  "aggregation": "Two directed judgments per unordered pair. Mean confidence measures confidence in the recorded verdicts, including negative votes.",
+  "edges": [
+    {
+      "a": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+      "b": "Multi-armed Bandit with Additional Observations",
+      "similar_votes": 2,
+      "dissimilar_votes": 0,
+      "mean_confidence": 0.94,
+      "rationales": [
+        "M-LCB and KL-UCB-AO use confidence information to allocate scarce feedback to alternatives that may be left undeployed, and apply a separate confidence criterion to select one alternative to act. KL-UCB-AO uses KL bounds and cost and budget thresholds to schedule extra samples of stationary arm rewards. M-LCB ranks experts for per-round training by lower bounds that account for their learning guarantees and uses upper bounds to choose deployment. Each training observation also updates the expert and can change its future predictions. That effect is central to regret against the best fixed decision across expert classes. Yun et al. benchmark the best fixed arm. The allocation principle transfers, while the arm confidence bounds and regret guarantee require a different analysis for learning experts. [Yun et al., §§2 and 3.2](https://yung-web.github.io/home/Publication/Journal/Multi_armed_Bandit_with_Additional_Observations.pdf)",
+        "KL-UCB-AO and M-LCB both use arm- or expert-specific confidence bounds to allocate observations beyond the single deployed choice. KL-UCB-AO uses extra reward samples to learn fixed arm means under a cumulative budget and charges for those samples in regret against the best fixed arm. M-LCB uses its per-round budget to train the experts with the lowest lower bounds, then deploys a smoothed decision from the trained expert with the lowest upper bound. Its bounds account for improvement with training, and its comparator is the best fixed decision available in any expert’s class. The shared mechanism is confidence-guided allocation of additional feedback. H-INF instead uses a two-level group procedure. [M-LCB, §§2–3](https://arxiv.org/html/2510.22654v3#S3)"
+      ],
+      "votes": [
+        {
+          "worker_id": "w01",
+          "their_paper_title": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+          "my_paper_title": "Multi-armed Bandit with Additional Observations",
+          "similar": true,
+          "confidence": 0.94,
+          "rationale": "M-LCB and KL-UCB-AO use confidence information to allocate scarce feedback to alternatives that may be left undeployed, and apply a separate confidence criterion to select one alternative to act. KL-UCB-AO uses KL bounds and cost and budget thresholds to schedule extra samples of stationary arm rewards. M-LCB ranks experts for per-round training by lower bounds that account for their learning guarantees and uses upper bounds to choose deployment. Each training observation also updates the expert and can change its future predictions. That effect is central to regret against the best fixed decision across expert classes. Yun et al. benchmark the best fixed arm. The allocation principle transfers, while the arm confidence bounds and regret guarantee require a different analysis for learning experts. [Yun et al., §§2 and 3.2](https://yung-web.github.io/home/Publication/Journal/Multi_armed_Bandit_with_Additional_Observations.pdf)"
+        },
+        {
+          "worker_id": "w04",
+          "their_paper_title": "Multi-armed Bandit with Additional Observations",
+          "my_paper_title": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+          "similar": true,
+          "confidence": 0.94,
+          "rationale": "KL-UCB-AO and M-LCB both use arm- or expert-specific confidence bounds to allocate observations beyond the single deployed choice. KL-UCB-AO uses extra reward samples to learn fixed arm means under a cumulative budget and charges for those samples in regret against the best fixed arm. M-LCB uses its per-round budget to train the experts with the lowest lower bounds, then deploys a smoothed decision from the trained expert with the lowest upper bound. Its bounds account for improvement with training, and its comparator is the best fixed decision available in any expert’s class. The shared mechanism is confidence-guided allocation of additional feedback. H-INF instead uses a two-level group procedure. [M-LCB, §§2–3](https://arxiv.org/html/2510.22654v3#S3)"
+        }
+      ]
+    },
+    {
+      "a": "Multi-armed Bandit with Additional Observations",
+      "b": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "similar_votes": 2,
+      "dissimilar_votes": 0,
+      "mean_confidence": 0.965,
+      "rationales": [
+        "The limited-advice algorithm and H-INF both play one member of a larger observed set and use inverse-probability estimates to learn from observations of unplayed alternatives. Limited advice draws extra queries uniformly and updates exponential weights. H-INF draws one candidate per group and uses a full-information learner to choose among those candidates. The paid-observation variant can skip feedback or omit the played arm, whereas Yun et al. always observe the played arm. Both benchmark a fixed alternative, and neither allocates feedback to train the alternatives themselves. [Yun et al., §§2 and 4.2](https://yung-web.github.io/home/Publication/Journal/Multi_armed_Bandit_with_Additional_Observations.pdf)",
+        "Both methods play one arm and actively acquire feedback from other arms, trading the cost of additional observations against their value for future arm selection. The shared mechanism is the allocation of observations. KL-UCB-AO uses confidence bounds and a cumulative budget that carries forward, while Seldin et al.'s paid-observation algorithm sets query probabilities from play weights and observation costs, then updates exponential weights with inverse-probability estimates. The former uses stochastic rewards and a fixed-arm benchmark in expectation. Seldin et al. use oblivious adversarial losses and the best fixed arm in hindsight. In both, observations inform the learner's choice without training the arms. [Seldin et al., §2.2](https://proceedings.mlr.press/v32/seldin14.pdf#page=4)"
+      ],
+      "votes": [
+        {
+          "worker_id": "w01",
+          "their_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+          "my_paper_title": "Multi-armed Bandit with Additional Observations",
+          "similar": true,
+          "confidence": 0.99,
+          "rationale": "The limited-advice algorithm and H-INF both play one member of a larger observed set and use inverse-probability estimates to learn from observations of unplayed alternatives. Limited advice draws extra queries uniformly and updates exponential weights. H-INF draws one candidate per group and uses a full-information learner to choose among those candidates. The paid-observation variant can skip feedback or omit the played arm, whereas Yun et al. always observe the played arm. Both benchmark a fixed alternative, and neither allocates feedback to train the alternatives themselves. [Yun et al., §§2 and 4.2](https://yung-web.github.io/home/Publication/Journal/Multi_armed_Bandit_with_Additional_Observations.pdf)"
+        },
+        {
+          "worker_id": "w02",
+          "their_paper_title": "Multi-armed Bandit with Additional Observations",
+          "my_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+          "similar": true,
+          "confidence": 0.94,
+          "rationale": "Both methods play one arm and actively acquire feedback from other arms, trading the cost of additional observations against their value for future arm selection. The shared mechanism is the allocation of observations. KL-UCB-AO uses confidence bounds and a cumulative budget that carries forward, while Seldin et al.'s paid-observation algorithm sets query probabilities from play weights and observation costs, then updates exponential weights with inverse-probability estimates. The former uses stochastic rewards and a fixed-arm benchmark in expectation. Seldin et al. use oblivious adversarial losses and the best fixed arm in hindsight. In both, observations inform the learner's choice without training the arms. [Seldin et al., §2.2](https://proceedings.mlr.press/v32/seldin14.pdf#page=4)"
+        }
+      ]
+    },
+    {
+      "a": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "b": "Regret in Online Combinatorial Optimization",
+      "similar_votes": 2,
+      "dissimilar_votes": 0,
+      "mean_confidence": 0.99,
+      "rationales": [
+        "Both methods divide each separately observed loss by its marginal inclusion probability, yielding an unbiased estimate for the online update. This mechanism transfers when each queried expert's loss is available separately. The combinatorial method uses mirror descent over feasible subsets, incurs the sum of the selected coordinates' losses and competes with a fixed feasible subset. Seldin et al. use exponential weights, incur only the deployed expert's loss in the limited-advice setting and compete with a fixed expert. Both estimate exogenous losses. [Seldin et al., Algorithm 1](https://proceedings.mlr.press/v32/seldin14.pdf#page=3)",
+        "Both papers use the same estimation mechanism. They sample a set of components to observe, divide each observed loss by its marginal observation probability, and feed the resulting estimates into an online weight update. The limited-advice and paid-observation algorithms use exponential weights to select one actor and can observe other components. OSMD uses mirror descent over feasible subsets, and the same subset determines both the additive loss and which coordinates are observed. The comparator is a fixed expert or arm in the former and a fixed feasible subset in the latter. The estimator transfers to randomized loss observation, but neither guarantee accounts for training that changes an expert’s future losses. [Audibert et al., §3, equation (6)](https://arxiv.org/pdf/1204.4710#page=10)"
+      ],
+      "votes": [
+        {
+          "worker_id": "w02",
+          "their_paper_title": "Regret in Online Combinatorial Optimization",
+          "my_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+          "similar": true,
+          "confidence": 0.99,
+          "rationale": "Both methods divide each separately observed loss by its marginal inclusion probability, yielding an unbiased estimate for the online update. This mechanism transfers when each queried expert's loss is available separately. The combinatorial method uses mirror descent over feasible subsets, incurs the sum of the selected coordinates' losses and competes with a fixed feasible subset. Seldin et al. use exponential weights, incur only the deployed expert's loss in the limited-advice setting and compete with a fixed expert. Both estimate exogenous losses. [Seldin et al., Algorithm 1](https://proceedings.mlr.press/v32/seldin14.pdf#page=3)"
+        },
+        {
+          "worker_id": "w03",
+          "their_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+          "my_paper_title": "Regret in Online Combinatorial Optimization",
+          "similar": true,
+          "confidence": 0.99,
+          "rationale": "Both papers use the same estimation mechanism. They sample a set of components to observe, divide each observed loss by its marginal observation probability, and feed the resulting estimates into an online weight update. The limited-advice and paid-observation algorithms use exponential weights to select one actor and can observe other components. OSMD uses mirror descent over feasible subsets, and the same subset determines both the additive loss and which coordinates are observed. The comparator is a fixed expert or arm in the former and a fixed feasible subset in the latter. The estimator transfers to randomized loss observation, but neither guarantee accounts for training that changes an expert’s future losses. [Audibert et al., §3, equation (6)](https://arxiv.org/pdf/1204.4710#page=10)"
+        }
+      ]
+    },
+    {
+      "a": "Multi-armed Bandit with Additional Observations",
+      "b": "Regret in Online Combinatorial Optimization",
+      "similar_votes": 1,
+      "dissimilar_votes": 1,
+      "mean_confidence": 0.91,
+      "rationales": [
+        "The shared mechanism is the semi-bandit estimator. The one-candidate-per-group draws in H-INF define an observed subset, and its within-group estimator weights each observed reward by the inverse of its inclusion probability, exactly as the combinatorial method does for observed coordinate losses. The subsequent optimization differs. Mirror descent optimizes the additive loss of the entire selected subset against the best fixed feasible subset. H-INF uses a second learner to play just one candidate and benchmarks the best fixed arm. The estimator transfers when individual feedback is available. The subset objective and guarantee do not carry over to allocating updates that change future predictions. [Yun et al., §4.2](https://yung-web.github.io/home/Publication/Journal/Multi_armed_Bandit_with_Additional_Observations.pdf)",
+        "Both papers use feedback from several components in a round, but they allocate and use it differently. KL-UCB-AO uses empirical rewards and confidence bounds to allocate extra observations from a budget that can carry forward. H-INF samples one candidate per group and uses a separate learner to decide which candidate acts. OSMD samples one feasible subset, incurs the sum of its coordinate losses, and uses inverse inclusion probabilities to estimate losses for a mirror descent update. Additional observations supply reward samples without training the arms. Its comparator is the best fixed arm by expected reward, with observation costs charged to the learner, while OSMD compares with the best fixed feasible subset by expected cumulative loss. [Audibert et al., §§1 and 3](https://arxiv.org/pdf/1204.4710)"
+      ],
+      "votes": [
+        {
+          "worker_id": "w01",
+          "their_paper_title": "Regret in Online Combinatorial Optimization",
+          "my_paper_title": "Multi-armed Bandit with Additional Observations",
+          "similar": true,
+          "confidence": 0.86,
+          "rationale": "The shared mechanism is the semi-bandit estimator. The one-candidate-per-group draws in H-INF define an observed subset, and its within-group estimator weights each observed reward by the inverse of its inclusion probability, exactly as the combinatorial method does for observed coordinate losses. The subsequent optimization differs. Mirror descent optimizes the additive loss of the entire selected subset against the best fixed feasible subset. H-INF uses a second learner to play just one candidate and benchmarks the best fixed arm. The estimator transfers when individual feedback is available. The subset objective and guarantee do not carry over to allocating updates that change future predictions. [Yun et al., §4.2](https://yung-web.github.io/home/Publication/Journal/Multi_armed_Bandit_with_Additional_Observations.pdf)"
+        },
+        {
+          "worker_id": "w03",
+          "their_paper_title": "Multi-armed Bandit with Additional Observations",
+          "my_paper_title": "Regret in Online Combinatorial Optimization",
+          "similar": false,
+          "confidence": 0.96,
+          "rationale": "Both papers use feedback from several components in a round, but they allocate and use it differently. KL-UCB-AO uses empirical rewards and confidence bounds to allocate extra observations from a budget that can carry forward. H-INF samples one candidate per group and uses a separate learner to decide which candidate acts. OSMD samples one feasible subset, incurs the sum of its coordinate losses, and uses inverse inclusion probabilities to estimate losses for a mirror descent update. Additional observations supply reward samples without training the arms. Its comparator is the best fixed arm by expected reward, with observation costs charged to the learner, while OSMD compares with the best fixed feasible subset by expected cumulative loss. [Audibert et al., §§1 and 3](https://arxiv.org/pdf/1204.4710)"
+        }
+      ]
+    },
+    {
+      "a": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+      "b": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.975,
+      "rationales": [
+        "The protocols both allow feedback from experts other than the one deployed, but use it for different decisions. M-LCB ranks experts for training by lower confidence bounds and uses upper bounds for deployment. Its bounds use the experts' own learning guarantees because each training update changes future predictions. Seldin et al. sample observations to estimate exogenous losses and update the learner's exponential weights. M-LCB compares against the lowest expected loss attainable by a fixed decision in any expert's class under i.i.d. outcomes, while Seldin et al. compare against a fixed expert's realized loss sequence. The separate choice of who acts and who supplies feedback transfers as a protocol design. The training allocation and regret analysis require a different mechanism. [Seldin et al., §2.1](https://proceedings.mlr.press/v32/seldin14.pdf#page=3)",
+        "Both protocols can reveal the loss of a choice that was not deployed. Limited Advice uses randomized queries and inverse-probability estimates to update exponential weights against the best fixed expert on an oblivious loss sequence. The paid variant also charges for queries. M-LCB uses observed training losses and known learning-rate bounds to decide which experts to update and whose smoothed decision to deploy. These updates change the experts’ future predictions, and the benchmark is the best fixed decision available in any expert’s class. Importance weighting is a possible extension under restricted feedback, outside the analyzed M-LCB mechanism. [M-LCB, §3 and Appendix A.3](https://arxiv.org/html/2510.22654v3#S3)"
+      ],
+      "votes": [
+        {
+          "worker_id": "w02",
+          "their_paper_title": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+          "my_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+          "similar": false,
+          "confidence": 0.97,
+          "rationale": "The protocols both allow feedback from experts other than the one deployed, but use it for different decisions. M-LCB ranks experts for training by lower confidence bounds and uses upper bounds for deployment. Its bounds use the experts' own learning guarantees because each training update changes future predictions. Seldin et al. sample observations to estimate exogenous losses and update the learner's exponential weights. M-LCB compares against the lowest expected loss attainable by a fixed decision in any expert's class under i.i.d. outcomes, while Seldin et al. compare against a fixed expert's realized loss sequence. The separate choice of who acts and who supplies feedback transfers as a protocol design. The training allocation and regret analysis require a different mechanism. [Seldin et al., §2.1](https://proceedings.mlr.press/v32/seldin14.pdf#page=3)"
+        },
+        {
+          "worker_id": "w04",
+          "their_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+          "my_paper_title": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+          "similar": false,
+          "confidence": 0.98,
+          "rationale": "Both protocols can reveal the loss of a choice that was not deployed. Limited Advice uses randomized queries and inverse-probability estimates to update exponential weights against the best fixed expert on an oblivious loss sequence. The paid variant also charges for queries. M-LCB uses observed training losses and known learning-rate bounds to decide which experts to update and whose smoothed decision to deploy. These updates change the experts’ future predictions, and the benchmark is the best fixed decision available in any expert’s class. Importance weighting is a possible extension under restricted feedback, outside the analyzed M-LCB mechanism. [M-LCB, §3 and Appendix A.3](https://arxiv.org/html/2510.22654v3#S3)"
+        }
+      ]
+    },
+    {
+      "a": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+      "b": "Regret in Online Combinatorial Optimization",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.985,
+      "rationales": [
+        "Both papers observe individual losses for a selected subset, but the subset serves a different purpose. M-LCB uses observed training losses and known expert regret bounds to choose whom to train, then uses an upper confidence bound to choose one expert to deploy. Training changes the experts’ future predictions. OSMD samples a subset that jointly incurs additive adversarial loss and uses inverse inclusion probabilities to update only the learner’s selection rule. M-LCB compares with the lowest expected loss attainable by a fixed decision in any expert’s class under i.i.d. outcomes. OSMD compares with the best fixed feasible subset on the loss sequence. The shared feedback format alone gives no shared training allocation rule. [Audibert et al., §§1 and 3](https://arxiv.org/pdf/1204.4710)",
+        "The clearest overlap is M-LCB’s top-M extension, where a chosen subset has an additive score and individual losses are available. Online Stochastic Mirror Descent samples the subset it plays and uses inverse-inclusion estimates and a mirror descent update to compete with the best fixed feasible subset on an adversarial loss sequence. M-LCB selects its update subset directly by ranking lower confidence bounds, and under its main protocol it deploys one expert’s smoothed decision. Its updates change future advice, and even the top-M benchmark is defined using the experts’ optimal expected losses. The subset feedback transfers as a modeling idea. The estimation and optimization rules differ. [M-LCB, §§3–4.1](https://arxiv.org/html/2510.22654v3#S4.SS1)"
+      ],
+      "votes": [
+        {
+          "worker_id": "w03",
+          "their_paper_title": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+          "my_paper_title": "Regret in Online Combinatorial Optimization",
+          "similar": false,
+          "confidence": 0.99,
+          "rationale": "Both papers observe individual losses for a selected subset, but the subset serves a different purpose. M-LCB uses observed training losses and known expert regret bounds to choose whom to train, then uses an upper confidence bound to choose one expert to deploy. Training changes the experts’ future predictions. OSMD samples a subset that jointly incurs additive adversarial loss and uses inverse inclusion probabilities to update only the learner’s selection rule. M-LCB compares with the lowest expected loss attainable by a fixed decision in any expert’s class under i.i.d. outcomes. OSMD compares with the best fixed feasible subset on the loss sequence. The shared feedback format alone gives no shared training allocation rule. [Audibert et al., §§1 and 3](https://arxiv.org/pdf/1204.4710)"
+        },
+        {
+          "worker_id": "w04",
+          "their_paper_title": "Regret in Online Combinatorial Optimization",
+          "my_paper_title": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+          "similar": false,
+          "confidence": 0.98,
+          "rationale": "The clearest overlap is M-LCB’s top-M extension, where a chosen subset has an additive score and individual losses are available. Online Stochastic Mirror Descent samples the subset it plays and uses inverse-inclusion estimates and a mirror descent update to compete with the best fixed feasible subset on an adversarial loss sequence. M-LCB selects its update subset directly by ranking lower confidence bounds, and under its main protocol it deploys one expert’s smoothed decision. Its updates change future advice, and even the top-M benchmark is defined using the experts’ optimal expected losses. The subset feedback transfers as a modeling idea. The estimation and optimization rules differ. [M-LCB, §§3–4.1](https://arxiv.org/html/2510.22654v3#S4.SS1)"
+        }
+      ]
+    }
+  ]
+}

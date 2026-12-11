@@ -1,0 +1,28 @@
+{
+  "worker_id": "w02",
+  "judgments": [
+    {
+      "their_paper_title": "Multi-armed Bandit with Additional Observations",
+      "my_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "similar": true,
+      "confidence": 0.94,
+      "rationale": "Both methods play one arm and actively acquire feedback from other arms, trading the cost of additional observations against their value for future arm selection. The shared mechanism is the allocation of observations. KL-UCB-AO uses confidence bounds and a cumulative budget that carries forward, while Seldin et al.'s paid-observation algorithm sets query probabilities from play weights and observation costs, then updates exponential weights with inverse-probability estimates. The former uses stochastic rewards and a fixed-arm benchmark in expectation. Seldin et al. use oblivious adversarial losses and the best fixed arm in hindsight. In both, observations inform the learner's choice without training the arms. [Seldin et al., §2.2](https://proceedings.mlr.press/v32/seldin14.pdf#page=4)"
+    },
+    {
+      "their_paper_title": "Regret in Online Combinatorial Optimization",
+      "my_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "similar": true,
+      "confidence": 0.99,
+      "rationale": "Both methods divide each separately observed loss by its marginal inclusion probability, yielding an unbiased estimate for the online update. This mechanism transfers when each queried expert's loss is available separately. The combinatorial method uses mirror descent over feasible subsets, incurs the sum of the selected coordinates' losses and competes with a fixed feasible subset. Seldin et al. use exponential weights, incur only the deployed expert's loss in the limited-advice setting and compete with a fixed expert. Both estimate exogenous losses. [Seldin et al., Algorithm 1](https://proceedings.mlr.press/v32/seldin14.pdf#page=3)"
+    },
+    {
+      "their_paper_title": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+      "my_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "similar": false,
+      "confidence": 0.97,
+      "rationale": "The protocols both allow feedback from experts other than the one deployed, but use it for different decisions. M-LCB ranks experts for training by lower confidence bounds and uses upper bounds for deployment. Its bounds use the experts' own learning guarantees because each training update changes future predictions. Seldin et al. sample observations to estimate exogenous losses and update the learner's exponential weights. M-LCB compares against the lowest expected loss attainable by a fixed decision in any expert's class under i.i.d. outcomes, while Seldin et al. compare against a fixed expert's realized loss sequence. The separate choice of who acts and who supplies feedback transfers as a protocol design. The training allocation and regret analysis require a different mechanism. [Seldin et al., §2.1](https://proceedings.mlr.press/v32/seldin14.pdf#page=3)"
+    }
+  ],
+  "agent_id": "agent-7bd87f6d4e7a42a887c3f2b7c1bdfac0",
+  "extraction_agent_id": "agent-0c58c7a5073e41718ee82781f38efc78"
+}

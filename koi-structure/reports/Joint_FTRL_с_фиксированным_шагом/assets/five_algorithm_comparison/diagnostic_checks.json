@@ -1,0 +1,450 @@
+{
+  "before_first_action": {
+    "summary": {
+      "matched": [
+        1
+      ],
+      "completed": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "attempts": 2,
+      "prefix": {
+        "length": 0,
+        "replicates": 2,
+        "means": null
+      }
+    },
+    "coverage": {
+      "fixed": {
+        "step": 6,
+        "probabilities": 5,
+        "action": 5,
+        "observations": 5,
+        "update_started": 5,
+        "update_succeeded": 5
+      },
+      "time": {
+        "step": 10,
+        "probabilities": 10,
+        "action": 10,
+        "observations": 10,
+        "update_started": 10,
+        "update_succeeded": 10
+      },
+      "adaptive": {
+        "step": 10,
+        "probabilities": 10,
+        "action": 10,
+        "observations": 10,
+        "update_started": 10,
+        "update_succeeded": 10
+      },
+      "limited": {
+        "step": 0,
+        "probabilities": 0,
+        "action": 10,
+        "observations": 10,
+        "update_started": 10,
+        "update_succeeded": 10
+      },
+      "hinf": {
+        "step": 0,
+        "probabilities": 0,
+        "action": 10,
+        "observations": 10,
+        "update_started": 10,
+        "update_succeeded": 10
+      }
+    },
+    "checks": {
+      "fixed": {
+        "rounds_with_observations": 5,
+        "checks": {
+          "step": 6,
+          "probabilities": 5,
+          "action": 5,
+          "observations": 5,
+          "update_q": 5
+        },
+        "violations": 0
+      },
+      "time": {
+        "rounds_with_observations": 10,
+        "checks": {
+          "step": 10,
+          "probabilities": 10,
+          "action": 10,
+          "observations": 10,
+          "update_q": 10
+        },
+        "violations": 0
+      },
+      "adaptive": {
+        "rounds_with_observations": 10,
+        "checks": {
+          "step": 10,
+          "probabilities": 10,
+          "action": 10,
+          "observations": 10,
+          "update_q": 10
+        },
+        "violations": 0
+      },
+      "limited": {
+        "rounds_with_observations": 10,
+        "checks": {
+          "step": 0,
+          "probabilities": 0,
+          "action": 10,
+          "observations": 10,
+          "update_q": 0
+        },
+        "violations": 0
+      },
+      "hinf": {
+        "rounds_with_observations": 10,
+        "checks": {
+          "step": 0,
+          "probabilities": 0,
+          "action": 10,
+          "observations": 10,
+          "update_q": 0
+        },
+        "violations": 0
+      }
+    },
+    "violations": 0
+  },
+  "last_update": {
+    "summary": {
+      "matched": [
+        1
+      ],
+      "completed": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "attempts": 2,
+      "prefix": {
+        "length": 5,
+        "replicates": 2,
+        "means": [
+          [
+            1.0,
+            0.75
+          ],
+          [
+            1.0,
+            0.5
+          ],
+          [
+            1.0,
+            0.75
+          ],
+          [
+            -0.5,
+            0.25
+          ],
+          [
+            2.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "coverage": {
+      "fixed": {
+        "step": 10,
+        "probabilities": 10,
+        "action": 10,
+        "observations": 10,
+        "update_started": 10,
+        "update_succeeded": 9
+      },
+      "time": {
+        "step": 10,
+        "probabilities": 10,
+        "action": 10,
+        "observations": 10,
+        "update_started": 10,
+        "update_succeeded": 10
+      },
+      "adaptive": {
+        "step": 10,
+        "probabilities": 10,
+        "action": 10,
+        "observations": 10,
+        "update_started": 10,
+        "update_succeeded": 10
+      },
+      "limited": {
+        "step": 0,
+        "probabilities": 0,
+        "action": 10,
+        "observations": 10,
+        "update_started": 10,
+        "update_succeeded": 10
+      },
+      "hinf": {
+        "step": 0,
+        "probabilities": 0,
+        "action": 10,
+        "observations": 10,
+        "update_started": 10,
+        "update_succeeded": 10
+      }
+    },
+    "checks": {
+      "fixed": {
+        "rounds_with_observations": 10,
+        "checks": {
+          "step": 10,
+          "probabilities": 10,
+          "action": 10,
+          "observations": 10,
+          "update_q": 10
+        },
+        "violations": 0
+      },
+      "time": {
+        "rounds_with_observations": 10,
+        "checks": {
+          "step": 10,
+          "probabilities": 10,
+          "action": 10,
+          "observations": 10,
+          "update_q": 10
+        },
+        "violations": 0
+      },
+      "adaptive": {
+        "rounds_with_observations": 10,
+        "checks": {
+          "step": 10,
+          "probabilities": 10,
+          "action": 10,
+          "observations": 10,
+          "update_q": 10
+        },
+        "violations": 0
+      },
+      "limited": {
+        "rounds_with_observations": 10,
+        "checks": {
+          "step": 0,
+          "probabilities": 0,
+          "action": 10,
+          "observations": 10,
+          "update_q": 0
+        },
+        "violations": 0
+      },
+      "hinf": {
+        "rounds_with_observations": 10,
+        "checks": {
+          "step": 0,
+          "probabilities": 0,
+          "action": 10,
+          "observations": 10,
+          "update_q": 0
+        },
+        "violations": 0
+      }
+    },
+    "violations": 0
+  },
+  "different_prefix_comparator": {
+    "summary": {
+      "matched": [
+        1
+      ],
+      "completed": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "attempts": 2,
+      "prefix": {
+        "length": 2,
+        "replicates": 2,
+        "means": [
+          [
+            1.5,
+            1.0
+          ],
+          [
+            1.5,
+            0.75
+          ],
+          [
+            1.5,
+            0.75
+          ],
+          [
+            0.5,
+            0.75
+          ],
+          [
+            1.5,
+            1.0
+          ]
+        ]
+      }
+    },
+    "coverage": {
+      "fixed": {
+        "step": 7,
+        "probabilities": 7,
+        "action": 7,
+        "observations": 7,
+        "update_started": 7,
+        "update_succeeded": 6
+      },
+      "time": {
+        "step": 10,
+        "probabilities": 10,
+        "action": 10,
+        "observations": 10,
+        "update_started": 10,
+        "update_succeeded": 10
+      },
+      "adaptive": {
+        "step": 10,
+        "probabilities": 10,
+        "action": 10,
+        "observations": 10,
+        "update_started": 10,
+        "update_succeeded": 10
+      },
+      "limited": {
+        "step": 0,
+        "probabilities": 0,
+        "action": 10,
+        "observations": 10,
+        "update_started": 10,
+        "update_succeeded": 10
+      },
+      "hinf": {
+        "step": 0,
+        "probabilities": 0,
+        "action": 10,
+        "observations": 10,
+        "update_started": 10,
+        "update_succeeded": 10
+      }
+    },
+    "checks": {
+      "fixed": {
+        "rounds_with_observations": 7,
+        "checks": {
+          "step": 7,
+          "probabilities": 7,
+          "action": 7,
+          "observations": 7,
+          "update_q": 7
+        },
+        "violations": 0
+      },
+      "time": {
+        "rounds_with_observations": 10,
+        "checks": {
+          "step": 10,
+          "probabilities": 10,
+          "action": 10,
+          "observations": 10,
+          "update_q": 10
+        },
+        "violations": 0
+      },
+      "adaptive": {
+        "rounds_with_observations": 10,
+        "checks": {
+          "step": 10,
+          "probabilities": 10,
+          "action": 10,
+          "observations": 10,
+          "update_q": 10
+        },
+        "violations": 0
+      },
+      "limited": {
+        "rounds_with_observations": 10,
+        "checks": {
+          "step": 0,
+          "probabilities": 0,
+          "action": 10,
+          "observations": 10,
+          "update_q": 0
+        },
+        "violations": 0
+      },
+      "hinf": {
+        "rounds_with_observations": 10,
+        "checks": {
+          "step": 0,
+          "probabilities": 0,
+          "action": 10,
+          "observations": 10,
+          "update_q": 0
+        },
+        "violations": 0
+      }
+    },
+    "manual_replicate_regrets": [
+      [
+        [
+          2,
+          1.5
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0.5
+        ],
+        [
+          1,
+          0.5
+        ]
+      ],
+      [
+        [
+          1,
+          0.5
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1.5
+        ]
+      ]
+    ],
+    "violations": 0
+  }
+}

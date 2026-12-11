@@ -1,0 +1,31 @@
+{
+  "run_id": "aad7243b0cd51aac_20261210T143806",
+  "query_hash": "aad7243b0cd51aac",
+  "question": "Compare the three selected papers in the setting of adversarial prediction with limited advice under a fixed quota \\(M\\). For each paper, state what the algorithm selects and observes, how the loss and comparator are defined, and what regret bound is proved. Cite the relevant theorem numbers or sections. If the set loss is defined as a sum, show how the bound changes when the loss is averaged over the set. Separately, determine whether any of the papers provides simultaneous regret guarantees for the predictor and the observed set along the same trajectory.",
+  "created_at": "2026-12-10T14:38:06Z",
+  "status": "staged",
+  "count": 3,
+  "papers": [
+    {
+      "title": "Regret in Online Combinatorial Optimization",
+      "url": "https://arxiv.org/abs/1204.4710",
+      "authors": "Jean-Yves Audibert, Sébastien Bubeck, Gábor Lugosi",
+      "year": 2014,
+      "abstract": ""
+    },
+    {
+      "title": "Multi-armed Bandit with Additional Observations",
+      "url": "https://doi.org/10.1145/3179416",
+      "authors": "Donggyu Yun, Alexandre Proutière, Sumyeong Ahn, Jinwoo Shin, Yung Yi",
+      "year": 2018,
+      "abstract": ""
+    },
+    {
+      "title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "url": "https://proceedings.mlr.press/v32/seldin14.html",
+      "authors": "Yevgeny Seldin, Peter Bartlett, Koby Crammer, Yasin Abbasi-Yadkori",
+      "year": 2014,
+      "abstract": ""
+    }
+  ]
+}

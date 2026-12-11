@@ -1,0 +1,28 @@
+{
+  "worker_id": "w03",
+  "findings": [
+    {
+      "paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "paper_url": "https://proceedings.mlr.press/v32/seldin14.html",
+      "answer": "With a fixed quota M, Algorithm 1 follows one expert drawn from exponential weights, queries M−1 additional experts uniformly without replacement, and observes the losses of all M queried experts. Theorem 1 bounds expected cumulative predictor regret against the best fixed expert in hindsight by 2√(NT ln N/M) against an oblivious adversary. The paper gives no simultaneous observed-set regret guarantee, and Algorithm 1 can incur linear observed-set regret against the best fixed size-M set even after averaging over the M members.",
+      "solution_summary": "The observations improve the loss estimates used to update the predictor. Theorem 2 gives a matching predictor-regret lower bound up to a √ln N factor under a more permissive total observation budget.",
+      "quotes": [
+        {
+          "text": "additional experts uniformly without replacement",
+          "why": "Algorithm 1 specifies how it fills the observation set after drawing the expert whose advice it plays."
+        },
+        {
+          "text": "against an oblivious adversary",
+          "why": "Theorem 1 states the adversary hypothesis for the expected regret bound."
+        }
+      ],
+      "source_sections": [
+        "§2.1, Algorithm 1 and Eq. (1), and Theorems 1–2. https://proceedings.mlr.press/v32/seldin14.pdf#page=3",
+        "§3, Lemma 5 and Corollary 6, Eqs. (6)–(7), and §3.1, Eqs. (9)–(11). https://proceedings.mlr.press/v32/seldin14.pdf#page=5",
+        "Appendix A, proof of Theorem 2. https://proceedings.mlr.press/v32/seldin14-supp.pdf#page=8",
+        "§2.2, paid-observations game and definition of cost-sensitive regret. https://proceedings.mlr.press/v32/seldin14.pdf#page=4"
+      ],
+      "details": "Protocol and comparator (§2.1, Algorithm 1). The loss function ℓ maps an action and an outcome to [0,1], with no convexity requirement. On round t the externally supplied quota M_t is an integer in [1,N]. The algorithm draws H_t from q_t(h) ∝ exp(−η_t Σ_{s<t} L_s^h), then samples M_t−1 distinct experts uniformly from the other N−1 to form O_t. It plays advice ξ_t^{H_t}, suffers L_t = ℓ_t^{H_t} = ℓ(ξ_t^{H_t},y_t), and gets the advice and loss information for h∈O_t. The outcome y_t is revealed, and losses outside O_t are unavailable in the feedback model. The criterion is R_T = E[Σ_{t=1}^T L_t] − min_h Σ_{t=1}^T ℓ_t^h, where the minimum ranges over all N fixed experts and the expectation is over the algorithm’s randomization for a fixed oblivious sequence.\n\nUpper bound (Theorem 1). For any positive nonincreasing learning-rate sequence η_t, R_T ≤ (N/2)Σ_{t=1}^T η_t/M_t + ln(N)/η_T. The anytime choice η_t = √(ln N/[N Σ_{s=1}^t 1/M_s]) gives R_T ≤ 2√(N ln N Σ_{t=1}^T 1/M_t). For M_t=M this is η_t = √(M ln N/(tN)) and R_T ≤ 2√(NT ln N/M).\n\nInternal proof bounds (§3 and §3.1). Eq. (1) uses p_t(h) = q_t(h) + (1−q_t(h))(M_t−1)/(N−1) and L_t^h = ℓ_t^h 1{h∈O_t}/p_t(h). Lemma 5, Eq. (6), gives the pathwise estimate-space inequality Σ_tΣ_h q_t(h)L_t^h − min_h Σ_t L_t^h ≤ Σ_t(η_t/2)Σ_h q_t(h)(L_t^h)^2 + ln(N)/η_T. Corollary 6 takes expectations and compares against the minimum of the per-expert expected cumulative estimates. Eqs. (9) and (11) give conditional unbiasedness E_t[L_t^h]=ℓ_t^h and the conditional second-moment bound E_t[Σ_h q_t(h)(L_t^h)^2] ≤ N/M_t. In Eq. (10), the equality between the first and last expressions follows from E_t[Σ_h q_t(h)L_t^h] = Σ_h q_t(h)ℓ_t^h = E_t[L_t]. The printed middle expression uses 1{h∈O_t}, which instead gives the expected observed-set sum and generally differs when M_t>1.\n\nObserved-set criterion (deduction from Algorithm 1). If the set loss is Σ_{h∈O_t}ℓ_t^h and the comparator is the best fixed size-M subset, the averaged regret is R_T^{set,avg} = (E[Σ_t Σ_{h∈O_t}ℓ_t^h] − min_{|S|=M} Σ_t Σ_{h∈S}ℓ_t^h)/M. For 1<M<N, take M experts with loss zero every round and N−M with loss one every round. The fixed-set comparator has zero loss. Each of the N−M unit-loss experts has inclusion probability at least (M−1)/(N−1) by Algorithm 1, so R_T^{set,avg} ≥ T(M−1)(N−M)/(M(N−1)) on this same run. At M=1 the two criteria coincide, and at M=N the observed set is unique. The paid-observations game in §2.2 chooses a variable-size O_t and adds Σ_{h∈O_t}c_t(h) to the played arm’s loss. Its comparator remains a fixed arm and the added term measures query costs.\n\nLower bound (Theorem 2 and Appendix A). For the N-armed game with N≥2, MT total observed rewards, and T ≥ 3N/(16M), inf_strategy sup_oblivious adversary R_T ≥ 0.03√(NT/M). Only MT must be an integer for this lower-bound statement. The observations may be allocated adaptively across rounds, including zero on some rounds, so the result applies to the more restrictive setting with exactly M observations on each round.\n\nBoth requested glossary paths were checked and were absent. The supplied snapshots contained no entries."
+    }
+  ]
+}

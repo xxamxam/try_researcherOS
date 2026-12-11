@@ -1,0 +1,38 @@
+{
+  "worker_id": "w01",
+  "findings": [
+    {
+      "paper_title": "Regret in Online Combinatorial Optimization",
+      "paper_url": "https://arxiv.org/abs/1204.4710",
+      "answer": "With quota M, Online Stochastic Mirror Descent samples a feasible M-element set, observes every selected coordinate’s loss, and pays their sum against the best fixed feasible set in expected cumulative loss. Theorem 4 gives summed semi-bandit pseudo-regret at most 2√(2MdT), or at most 2√(2dT/M) when the set loss is averaged. The paper proves observed-set regret only and has no separate prediction decision or single-predictor regret guarantee on the same trajectory.",
+      "solution_summary": "The selected set is both the action charged for loss and the source of feedback. The mirror-descent analysis bounds an internal estimated-loss comparison against the same fixed-set comparator and converts it to the set pseudo-regret.",
+      "quotes": [
+        {
+          "text": "the player observes only the coordinates",
+          "why": "Section 1 specifies that semi-bandit feedback reveals the losses of the selected coordinates."
+        },
+        {
+          "text": "any non-negative unbiased loss estimate",
+          "why": "Theorem 4 states the requirements on loss estimates for its general potential-based bound."
+        }
+      ],
+      "source_sections": [
+        "Published journal version, §3, Theorems 3.1 and 3.2 (arXiv v2 Theorems 3 and 4).",
+        "§1 and footnote 1, pp. 2–3, §1.1 and Figure 1",
+        "§1.3 and Table 1, pp. 4–5",
+        "§2.2, Figure 3, equations (2)–(4), and Theorem 2 and its proof, pp. 8–10",
+        "§3, equation (6), Theorem 3 and its proof, Definition 2, and Theorem 4 and its proof, pp. 10–13",
+        "§4, Theorem 5 and equation (8), pp. 13–14"
+      ],
+      "details": {
+        "protocol": "Set m=M and n=T in the source notation, with d coordinates. The feasible family A is a subset of {0,1}^d with ||a||₁=m for every a∈A. The unrestricted quota case is the family of all m-subsets in §1.1. At round t, OSMD draws a_t∼p_t on A with x_t=E_{a∼p_t}[a]∈conv(A). The adversary chooses z_t∈[0,1]^d using the past (p_s,a_s,z_s) for s<t. The learner chooses p_t using past masked feedback and observes (a_t(i)z_t(i))_{i=1}^d after the draw. Equation (6) uses ẑ_t(i)=a_t(i)z_t(i)/x_t(i), with x_t(i) the inclusion probability on playable coordinates. [§1, §1.1, and Figure 1](https://arxiv.org/pdf/1204.4710#page=2). [Figure 3 and equation (6)](https://arxiv.org/pdf/1204.4710#page=9).",
+        "loss_and_comparator": "The round loss is a_tᵀz_t=Σ_{i:a_t(i)=1}z_t(i). The source defines R_n=E[Σ_{t=1}^n a_tᵀz_t]−min_{a∈A}E[Σ_{t=1}^n aᵀz_t]. The minimum sits outside the expectation, so the comparator is a fixed feasible set that minimizes expected cumulative loss under the induced loss sequence. Footnote 1 distinguishes the stronger criterion E[Σ_t a_tᵀz_t−min_{a∈A}Σ_t aᵀz_t]. The criteria coincide on a fixed deterministic loss sequence. Dividing all round losses by m divides the same comparator loss and regret by m. [§1 and footnote 1](https://arxiv.org/pdf/1204.4710#page=2).",
+        "main_theorem": "Theorem 4 applies to OSMD with F=F_ψ and nonnegative unbiased loss estimates. In Definition 2, a potential here is a convex C¹ function ψ:(−∞,b)→(0,∞) with ψ′>0, endpoint limits 0 and +∞, and ∫₀¹|ψ⁻¹(s)|ds<∞. The regularizer is F_ψ(x)=Σ_i∫₀^{x_i}ψ⁻¹(s)ds. Writing Δ_F=sup_{a∈A}F(a)−F(x₁), the general bound is R_n≤Δ_F/η+(η/2)Σ_{t,i}E[ẑ_t(i)²/(ψ⁻¹)′(x_t(i))]. With (6), ψ(u)=(−u)^(−q) for u<0 and q>1, and η=√[(2/(q−1))(m^(1−2/q)/d^(1−2/q))/n], it gives R_n≤q√[2mdn/(q−1)], hence R_n/m≤q√[2dn/((q−1)m)]. At q=2, η=√(2/n), R_n≤2√(2mdn), and R_n/m≤2√(2dn/m). [Definition 2 and Theorem 4](https://arxiv.org/pdf/1204.4710#page=11).",
+        "internal_and_entropy_bounds": "Theorem 2 assumes a Legendre regularizer, condition (2) that ∇F(x)−ηẑ_t lies in the dual domain for x∈conv(A)∩D, and E_{a_t∼p_t}[ẑ_t]=z_t. It bounds R_n by Δ_F/η+η⁻¹Σ_t E[D_{F*}(∇F(x_t)−ηẑ_t,∇F(x_t))], where D_{F*} is the dual Bregman divergence. Its proof bounds the estimated comparison Σ_t(x_t−a)ᵀẑ_t for each fixed a∈A and uses E[Σ_t(x_t−a)ᵀẑ_t]=E[Σ_t(a_t−a)ᵀz_t]. Under (6), even the learner-side equality x_tᵀẑ_t=a_tᵀz_t holds in each round. Theorem 3 uses negative entropy F(x)=Σ_i(x_i log x_i−x_i) and nonnegative unbiased estimates. With (6) and η=√[2m log(d/m)/(nd)] for m<d, it gives R_n≤√[2mdn log(d/m)] and R_n/m≤√[2dn log(d/m)/m]. If m=d, there is only one feasible action and regret is zero. Theorem 3’s displayed intermediate variance term omits the expectation, which is used in its proof to obtain the stated rate. [Theorem 2 and its proof](https://arxiv.org/pdf/1204.4710#page=8). [Theorem 3 and its proof](https://arxiv.org/pdf/1204.4710#page=10).",
+        "same_trajectory": "The protocol in Figure 1 assigns one action a_t and one loss a_tᵀz_t to each round. Both the internal estimated-loss inequality and the final regret theorem compare to a fixed a∈A. Averaging the set loss therefore preserves a fixed-set benchmark. For example, if one coordinate always has loss 0 and all others always have loss 1, repeatedly choosing a fixed set containing the zero-loss coordinate gives zero set regret. Drawing a predictor uniformly from that same set would incur expected regret n(m−1)/m against the best single coordinate. This is a consequence of the protocol and comparator equations. [§1, Figure 1, and §1.1](https://arxiv.org/pdf/1204.4710#page=2). [Theorem 2 proof](https://arxiv.org/pdf/1204.4710#page=9).",
+        "lower_bounds": "Section 3 and Table 1 give a worst-case semi-bandit lower bound of order √(mdn), or √(dn/m) for averaged set losses, by reduction from multi-armed bandits. The paper gives no numerical constant in that semi-bandit discussion, and §1.3 takes the worst case over feasible action families. The explicit nearby result in Theorem 5 is for aggregate-only bandit feedback. If n≥d≥2m, there exists an m-element action family A for which inf_strategies sup_adversaries R_n≥0.02m√(dn), or at least 0.02√(dn) after averaging. Section 4 also reports the prior aggregate-feedback upper bound 2m^(3/2)√[3dn log(ed/m)]. [§1.3 and Table 1](https://arxiv.org/pdf/1204.4710#page=4). [§3 lower-bound discussion](https://arxiv.org/pdf/1204.4710#page=11). [§4 and Theorem 5](https://arxiv.org/pdf/1204.4710#page=13).",
+        "glossary_check": "Both requested glossary files were absent on reread, consistent with the supplied empty snapshots. The paths checked were /Users/ilgam/my_files/study/1_asp/ai_research/tree/glossary.txt and /Users/ilgam/my_files/study/1_asp/ai_research/tree/try_researcherOS/koi-structure/glossary.txt."
+      }
+    }
+  ]
+}

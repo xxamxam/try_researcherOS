@@ -1,0 +1,89 @@
+{
+  "question": "Expand the literature review to address the research task, taking into account the sources already in the library.",
+  "findings": [
+    {
+      "worker_id": "w01",
+      "paper_title": "Multi-armed Bandit with Additional Observations",
+      "paper_url": "https://doi.org/10.1145/3179416",
+      "answer": "Each round, the learner plays one arm and chooses which other arms to observe before any current rewards are revealed. Each extra observation consumes one unit from a cumulative budget that can carry forward and incurs a cost in regret, which compares the learner’s expected net reward with the highest expected cumulative reward of any fixed arm. The transferable idea is to separate the choice of who acts from the choice of who receives feedback. The paper models feedback as reward samples from arms, so applying its guarantees to self-learning experts would require modeling how feedback changes their future performance.",
+      "solution_summary": "KL-UCB-AO ranks arms by empirical mean and uses KL confidence bounds, the observation budget, and the observation cost to choose which arms to observe and which one to play, while H-INF draws one candidate per group using a bandit learner, selects one candidate to play using a full-information learner over groups, and observes all candidates’ rewards.",
+      "quotes": [
+        {
+          "text": "schedules additional arms from which she observes the reward at the end of the round",
+          "why": "This establishes that the learner chooses extra sources of reward feedback and receives their rewards after the round’s decision.",
+          "locator": "Section 2, article page 13:4, first paragraph"
+        }
+      ],
+      "evidence_url": "https://yung-web.github.io/home/Publication/Journal/Multi_armed_Bandit_with_Additional_Observations.pdf",
+      "inspected_sections": [
+        "Section 2, pp. 13:4–13:5. Feedback includes the played arm and the selected extra arms. The comparator is the fixed arm with the highest expected cumulative reward.",
+        "Sections 3.1–3.2, pp. 13:5–13:7, Theorems 3.1–3.2 and KL-UCB-AO pseudocode. The stochastic analysis uses per-arm i.i.d. Bernoulli rewards and a unique best mean. KL-UCB-AO is asymptotically optimal, with bounded regret when extra observations are free and the cumulative budget is sufficiently large on the logarithmic scale.",
+        "Sections 4.1–4.3, pp. 13:11–13:14, H-INF pseudocode and Theorem 4.1. The adversary can use past decisions and chooses current rewards before the learner chooses which arms to observe. H-INF uses M observations per round including the played arm, with M−1 free extras, and attains order-optimal regret O(max{sqrt(NT/M), sqrt(T log N)}).",
+        "Sections 5–5.1, pp. 13:15–13:16. The synthetic evaluation compares KL-UCB-AO against plain KL-UCB and variants that spend the observation budget by round-robin or confidence-interval width. The experiments evaluate KL-UCB-AO only."
+      ]
+    },
+    {
+      "worker_id": "w02",
+      "paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "paper_url": "https://proceedings.mlr.press/v32/seldin14.html",
+      "answer": "With an externally supplied budget of M_t queries, the learner follows one queried expert and observes only the queried experts’ losses in [0,1], obtaining expected regret at most 2√(N ln(N) Σ_t 1/M_t) against the best fixed expert in hindsight under an oblivious adversary. In the paid-observation variant, the learner can query any subset, including the empty set, and can omit the played arm. Observation charges count toward regret against the best fixed arm’s cumulative loss. The transferable idea is to separate the choice of who acts from the choice of whose loss to observe, but the guarantees use fixed loss sequences and therefore leave open how to allocate training resources when that allocation changes experts’ future performance.",
+      "solution_summary": "Both algorithms sample the acting expert or arm using exponential weights and update those weights with inverse-probability loss estimates, with Algorithm 1 querying M_t−1 additional experts uniformly without replacement and Algorithm 2 querying arms with probabilities based on their play weights and observation costs.",
+      "quotes": [
+        {
+          "text": "the number of observations is chosen by the algorithm and it may be equal to zero.",
+          "why": "This establishes that the paid-observation learner controls how much feedback to acquire on each round and can skip feedback altogether.",
+          "locator": "Section 2.2, PDF page 4, paragraph immediately after the formal game definition"
+        }
+      ],
+      "evidence_url": "https://proceedings.mlr.press/v32/seldin14.pdf",
+      "inspected_sections": [
+        "Section 2.1, formal game and regret definitions, Algorithm 1, and Theorems 1–2",
+        "Section 2.2, formal game and cost-sensitive regret definitions, Algorithm 2, and Theorem 3",
+        "Section 3.1, proof of Theorem 1, including the loss estimator’s unbiasedness and second-moment calculation"
+      ]
+    },
+    {
+      "worker_id": "w03",
+      "paper_title": "Regret in Online Combinatorial Optimization",
+      "paper_url": "https://arxiv.org/abs/1204.4710",
+      "answer": "The learner selects one feasible subset of m out of d coordinates per round, incurs the sum of their bounded adversarial losses, and is compared with the fixed subset that minimizes expected cumulative loss on the same loss sequence. Over n rounds, observing each selected coordinate’s loss gives a worst-case minimax regret order of √(mdn), while observing only their sum gives a lower bound of order m√(dn) for n ≥ d ≥ 2m. For budgeted experts, the transferable idea is to use randomized inclusion probabilities to estimate separately observed losses under an additive loss model. A separate choice of which expert acts and changes to experts’ future performance caused by training require their own analysis.",
+      "solution_summary": "Online Stochastic Mirror Descent samples a feasible subset with prescribed inclusion probabilities, divides each observed coordinate loss by its inclusion probability, takes a mirror descent step in dual space using the resulting unbiased estimates, and projects back onto the convex hull of feasible subsets.",
+      "quotes": [
+        {
+          "text": "the delays of each edge on the chosen path, or only the total delay of the chosen path.",
+          "why": "The shortest-path example illustrates the distinction between observing each selected component’s loss and observing only the aggregate loss of the chosen action.",
+          "locator": "arXiv PDF p. 3, §1.1, online shortest path example"
+        }
+      ],
+      "evidence_url": "https://arxiv.org/pdf/1204.4710",
+      "inspected_sections": [
+        "§1, pp. 2–3, including footnote 1 and Figure 1 (fixed-action comparator and three feedback regimes, including observation of the entire loss vector under full information)",
+        "§2.2, pp. 8–9, Theorem 2 and Figure 3 (mirror descent update and unbiased-estimate requirement)",
+        "§3, pp. 10–13, equation (6) and Theorem 4 (semi-bandit estimator and regret bound)",
+        "§4, pp. 13–14, Theorem 5 (aggregate-feedback lower bound)"
+      ]
+    },
+    {
+      "worker_id": "w04",
+      "paper_title": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+      "paper_url": "https://arxiv.org/abs/2510.22654",
+      "answer": "The paper separates deployment from training: one expert supplies the deployed decision, up to M of K experts receive updates, and the realized loss of each expert selected for training must be available even when that expert is not deployed. Under i.i.d. outcomes, losses bounded in [0,1], and known anytime expert regret bounds of order n^α up to logarithmic factors after n updates, M-LCB achieves anytime high-probability regret of order √(KT/M) + (K/M)^(1−α)T^α up to logarithmic factors, measured against T times the lowest expected loss attainable by a fixed decision in any expert’s class. The same allocation rule extends to a multiple-play benchmark against the best M experts by their optimal expected losses, while transfer to settings with only deployed-action feedback would require estimation whose formal analysis the paper leaves open.",
+      "solution_summary": "M-LCB builds confidence bounds from observed training losses and the experts’ known regret bounds, trains the M experts with the smallest lower bounds, and deploys a smoothed decision from the selected expert with the smallest upper bound.",
+      "quotes": [
+        {
+          "text": "Experts update their internal parameters based solely on their own prediction loss",
+          "why": "This identifies the feedback used for each expert’s update. The protocol separately specifies that the loss must be available for every expert selected for training, including those whose advice is not deployed.",
+          "locator": "§2.1, third paragraph, immediately before the protocol box"
+        }
+      ],
+      "evidence_url": "https://arxiv.org/html/2510.22654v3",
+      "inspected_sections": [
+        "§1.1 and Table 1, related work on model selection, limited advice, and multiple-play bandits",
+        "§§2.1–2.4, training protocol, feedback availability, stochastic assumptions, and regret comparator in Eqs. (1)–(2)",
+        "§3, Definition 1, Assumption 3, and Algorithm 1",
+        "§4, Theorem 1, and §§4.1–4.2, top-M comparator and comparison with neighboring settings",
+        "Appendix §§A.2–A.3, sampled-action feedback for trained bandit experts and limits of off-policy estimation"
+      ]
+    }
+  ]
+}

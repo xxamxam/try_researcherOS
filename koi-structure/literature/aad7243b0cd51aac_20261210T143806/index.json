@@ -1,0 +1,277 @@
+{
+  "run_id": "aad7243b0cd51aac_20261210T143806",
+  "query_hash": "aad7243b0cd51aac",
+  "question": "Compare the three selected papers in the setting of adversarial prediction with limited advice under a fixed quota \\(M\\). For each paper, state what the algorithm selects and observes, how the loss and comparator are defined, and what regret bound is proved. Cite the relevant theorem numbers or sections. If the set loss is defined as a sum, show how the bound changes when the loss is averaged over the set. Separately, determine whether any of the papers provides simultaneous regret guarantees for the predictor and the observed set along the same trajectory.",
+  "created_at": "2026-12-10T14:38:06Z",
+  "finished_at": "2026-12-10T14:48:18.026Z",
+  "status": "completed",
+  "count": 3,
+  "paper_count": 3,
+  "worker_count": 3,
+  "cluster_backend": "multi_agent",
+  "rw_critic_score": 96,
+  "rw_critic_pass": true,
+  "clusters": [
+    {
+      "key": "single-action-with-additional-feedback",
+      "label": "Single-action prediction with additional feedback",
+      "description": "The learner plays one observed expert or arm and scores that choice against the best fixed individual choice.",
+      "similarity_basis": "Both algorithms use losses or rewards of unplayed observed choices to update a policy that scores one played choice. Uniform extra queries and per-group sampling allocate this feedback differently.",
+      "paper_titles": [
+        "Multi-armed Bandit with Additional Observations",
+        "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations"
+      ],
+      "papers": [
+        {
+          "title": "Multi-armed Bandit with Additional Observations",
+          "url": "https://doi.org/10.1145/3179416",
+          "authors": "Donggyu Yun, Alexandre Proutière, Sumyeong Ahn, Jinwoo Shin, Yung Yi",
+          "year": 2018,
+          "abstract": "",
+          "worker_id": "w02",
+          "cluster_key": "single-action-with-additional-feedback",
+          "primary_cluster_key": "single-action-with-additional-feedback",
+          "cluster_keys": [
+            "single-action-with-additional-feedback",
+            "semi-bandit-set-optimization"
+          ],
+          "membership_scores": {
+            "single-action-with-additional-feedback": 0.97,
+            "semi-bandit-set-optimization": 0.55
+          },
+          "rationale": "Theorem 4.1 scores a single arm. The within-group proof also controls observed sets against the fixed partition as a secondary connection.",
+          "tldr": "Layer 1 runs a bandit INF instance in each group and receives feedback for its candidate every round. Layer 2 runs full-information INF over the M groups, using each group’s current candidate reward as its reward. The proof combines the within-group bound for the group containing the best fixed arm with the upper-layer regret against the best fixed group’s sequence of candidates.",
+          "query_answer": "H-INF observes one sampled arm from each of M fixed groups and plays one of those M arms. Theorem 4.1 bounds expected regret against the best fixed single arm by O(max{√(NT/M), √(T log N)}). On the same trajectory, the §4.3 analysis also implies an averaged observed-set guarantee against fixed sets with exactly one arm per group, while H-INF can incur linear observed-set regret against an unrestricted size-M comparator.",
+          "quotes": [
+            {
+              "text": "before the decision maker selects the observed arms",
+              "why": "§2 specifies when the non-oblivious adversary must choose the current rewards."
+            },
+            {
+              "text": "Play the candidate arm of",
+              "why": "H-INF pseudocode, Step 8, identifies the single played arm as the candidate from the sampled group."
+            },
+            {
+              "text": "the reward of the candidate arm",
+              "why": "§4.3 defines the group reward as a single candidate reward, which identifies what the comparator in Eq. (22) earns."
+            }
+          ]
+        },
+        {
+          "title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+          "url": "https://proceedings.mlr.press/v32/seldin14.html",
+          "authors": "Yevgeny Seldin, Peter Bartlett, Koby Crammer, Yasin Abbasi-Yadkori",
+          "year": 2014,
+          "abstract": "",
+          "worker_id": "w03",
+          "cluster_key": "single-action-with-additional-feedback",
+          "primary_cluster_key": "single-action-with-additional-feedback",
+          "cluster_keys": [
+            "single-action-with-additional-feedback"
+          ],
+          "membership_scores": {
+            "single-action-with-additional-feedback": 0.97
+          },
+          "rationale": "Algorithm 1 uses extra feedback to control regret of the followed expert.",
+          "tldr": "The observations improve the loss estimates used to update the predictor. Theorem 2 gives a matching predictor-regret lower bound up to a √ln N factor under a more permissive total observation budget.",
+          "query_answer": "With a fixed quota M, Algorithm 1 follows one expert drawn from exponential weights, queries M−1 additional experts uniformly without replacement, and observes the losses of all M queried experts. Theorem 1 bounds expected cumulative predictor regret against the best fixed expert in hindsight by 2√(NT ln N/M) against an oblivious adversary. The paper gives no simultaneous observed-set regret guarantee, and Algorithm 1 can incur linear observed-set regret against the best fixed size-M set even after averaging over the M members.",
+          "quotes": [
+            {
+              "text": "additional experts uniformly without replacement",
+              "why": "Algorithm 1 specifies how it fills the observation set after drawing the expert whose advice it plays."
+            },
+            {
+              "text": "against an oblivious adversary",
+              "why": "Theorem 1 states the adversary hypothesis for the expected regret bound."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "semi-bandit-set-optimization",
+      "label": "Semi-bandit optimization of the selected set",
+      "description": "The learner plays a feasible set, sees each selected coordinate loss, and scores the sum against the best fixed feasible set.",
+      "similarity_basis": "The same sampled set specifies both the action that incurs loss and the coordinate-level feedback used by mirror descent.",
+      "paper_titles": [
+        "Regret in Online Combinatorial Optimization"
+      ],
+      "papers": [
+        {
+          "title": "Regret in Online Combinatorial Optimization",
+          "url": "https://arxiv.org/abs/1204.4710",
+          "authors": "Jean-Yves Audibert, Sébastien Bubeck, Gábor Lugosi",
+          "year": 2014,
+          "abstract": "",
+          "worker_id": "w01",
+          "cluster_key": "semi-bandit-set-optimization",
+          "primary_cluster_key": "semi-bandit-set-optimization",
+          "cluster_keys": [
+            "semi-bandit-set-optimization"
+          ],
+          "membership_scores": {
+            "semi-bandit-set-optimization": 1
+          },
+          "rationale": "The observed set is the scored action and the benchmark is a fixed feasible set.",
+          "tldr": "The selected set is both the action charged for loss and the source of feedback. The mirror-descent analysis bounds an internal estimated-loss comparison against the same fixed-set comparator and converts it to the set pseudo-regret.",
+          "query_answer": "With quota M, Online Stochastic Mirror Descent samples a feasible M-element set, observes every selected coordinate’s loss, and pays their sum against the best fixed feasible set in expected cumulative loss. Theorem 4 gives summed semi-bandit pseudo-regret at most 2√(2MdT), or at most 2√(2dT/M) when the set loss is averaged. The paper proves observed-set regret only and has no separate prediction decision or single-predictor regret guarantee on the same trajectory.",
+          "quotes": [
+            {
+              "text": "the player observes only the coordinates",
+              "why": "Section 1 specifies that semi-bandit feedback reveals the losses of the selected coordinates."
+            },
+            {
+              "text": "any non-negative unbiased loss estimate",
+              "why": "Theorem 4 states the requirements on loss estimates for its general potential-based bound."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "title": "Multi-armed Bandit with Additional Observations",
+      "url": "https://doi.org/10.1145/3179416",
+      "authors": "Donggyu Yun, Alexandre Proutière, Sumyeong Ahn, Jinwoo Shin, Yung Yi",
+      "year": 2018,
+      "abstract": "",
+      "worker_id": "w02",
+      "cluster_key": "single-action-with-additional-feedback",
+      "primary_cluster_key": "single-action-with-additional-feedback",
+      "cluster_keys": [
+        "single-action-with-additional-feedback",
+        "semi-bandit-set-optimization"
+      ],
+      "membership_scores": {
+        "single-action-with-additional-feedback": 0.97,
+        "semi-bandit-set-optimization": 0.55
+      },
+      "rationale": "Theorem 4.1 scores a single arm. The within-group proof also controls observed sets against the fixed partition as a secondary connection.",
+      "tldr": "Layer 1 runs a bandit INF instance in each group and receives feedback for its candidate every round. Layer 2 runs full-information INF over the M groups, using each group’s current candidate reward as its reward. The proof combines the within-group bound for the group containing the best fixed arm with the upper-layer regret against the best fixed group’s sequence of candidates.",
+      "query_answer": "H-INF observes one sampled arm from each of M fixed groups and plays one of those M arms. Theorem 4.1 bounds expected regret against the best fixed single arm by O(max{√(NT/M), √(T log N)}). On the same trajectory, the §4.3 analysis also implies an averaged observed-set guarantee against fixed sets with exactly one arm per group, while H-INF can incur linear observed-set regret against an unrestricted size-M comparator.",
+      "quotes": [
+        {
+          "text": "before the decision maker selects the observed arms",
+          "why": "§2 specifies when the non-oblivious adversary must choose the current rewards."
+        },
+        {
+          "text": "Play the candidate arm of",
+          "why": "H-INF pseudocode, Step 8, identifies the single played arm as the candidate from the sampled group."
+        },
+        {
+          "text": "the reward of the candidate arm",
+          "why": "§4.3 defines the group reward as a single candidate reward, which identifies what the comparator in Eq. (22) earns."
+        }
+      ]
+    },
+    {
+      "title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "url": "https://proceedings.mlr.press/v32/seldin14.html",
+      "authors": "Yevgeny Seldin, Peter Bartlett, Koby Crammer, Yasin Abbasi-Yadkori",
+      "year": 2014,
+      "abstract": "",
+      "worker_id": "w03",
+      "cluster_key": "single-action-with-additional-feedback",
+      "primary_cluster_key": "single-action-with-additional-feedback",
+      "cluster_keys": [
+        "single-action-with-additional-feedback"
+      ],
+      "membership_scores": {
+        "single-action-with-additional-feedback": 0.97
+      },
+      "rationale": "Algorithm 1 uses extra feedback to control regret of the followed expert.",
+      "tldr": "The observations improve the loss estimates used to update the predictor. Theorem 2 gives a matching predictor-regret lower bound up to a √ln N factor under a more permissive total observation budget.",
+      "query_answer": "With a fixed quota M, Algorithm 1 follows one expert drawn from exponential weights, queries M−1 additional experts uniformly without replacement, and observes the losses of all M queried experts. Theorem 1 bounds expected cumulative predictor regret against the best fixed expert in hindsight by 2√(NT ln N/M) against an oblivious adversary. The paper gives no simultaneous observed-set regret guarantee, and Algorithm 1 can incur linear observed-set regret against the best fixed size-M set even after averaging over the M members.",
+      "quotes": [
+        {
+          "text": "additional experts uniformly without replacement",
+          "why": "Algorithm 1 specifies how it fills the observation set after drawing the expert whose advice it plays."
+        },
+        {
+          "text": "against an oblivious adversary",
+          "why": "Theorem 1 states the adversary hypothesis for the expected regret bound."
+        }
+      ]
+    },
+    {
+      "title": "Regret in Online Combinatorial Optimization",
+      "url": "https://arxiv.org/abs/1204.4710",
+      "authors": "Jean-Yves Audibert, Sébastien Bubeck, Gábor Lugosi",
+      "year": 2014,
+      "abstract": "",
+      "worker_id": "w01",
+      "cluster_key": "semi-bandit-set-optimization",
+      "primary_cluster_key": "semi-bandit-set-optimization",
+      "cluster_keys": [
+        "semi-bandit-set-optimization"
+      ],
+      "membership_scores": {
+        "semi-bandit-set-optimization": 1
+      },
+      "rationale": "The observed set is the scored action and the benchmark is a fixed feasible set.",
+      "tldr": "The selected set is both the action charged for loss and the source of feedback. The mirror-descent analysis bounds an internal estimated-loss comparison against the same fixed-set comparator and converts it to the set pseudo-regret.",
+      "query_answer": "With quota M, Online Stochastic Mirror Descent samples a feasible M-element set, observes every selected coordinate’s loss, and pays their sum against the best fixed feasible set in expected cumulative loss. Theorem 4 gives summed semi-bandit pseudo-regret at most 2√(2MdT), or at most 2√(2dT/M) when the set loss is averaged. The paper proves observed-set regret only and has no separate prediction decision or single-predictor regret guarantee on the same trajectory.",
+      "quotes": [
+        {
+          "text": "the player observes only the coordinates",
+          "why": "Section 1 specifies that semi-bandit feedback reveals the losses of the selected coordinates."
+        },
+        {
+          "text": "any non-negative unbiased loss estimate",
+          "why": "Theorem 4 states the requirements on loss estimates for its general potential-based bound."
+        }
+      ]
+    }
+  ],
+  "paper_assignments": [
+    {
+      "paper_title": "Multi-armed Bandit with Additional Observations",
+      "primary_cluster_key": "single-action-with-additional-feedback",
+      "cluster_keys": [
+        "single-action-with-additional-feedback",
+        "semi-bandit-set-optimization"
+      ],
+      "membership_scores": {
+        "single-action-with-additional-feedback": 0.97,
+        "semi-bandit-set-optimization": 0.55
+      },
+      "rationale": "Theorem 4.1 scores a single arm. The within-group proof also controls observed sets against the fixed partition as a secondary connection."
+    },
+    {
+      "paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "primary_cluster_key": "single-action-with-additional-feedback",
+      "cluster_keys": [
+        "single-action-with-additional-feedback"
+      ],
+      "membership_scores": {
+        "single-action-with-additional-feedback": 0.97
+      },
+      "rationale": "Algorithm 1 uses extra feedback to control regret of the followed expert."
+    },
+    {
+      "paper_title": "Regret in Online Combinatorial Optimization",
+      "primary_cluster_key": "semi-bandit-set-optimization",
+      "cluster_keys": [
+        "semi-bandit-set-optimization"
+      ],
+      "membership_scores": {
+        "semi-bandit-set-optimization": 1
+      },
+      "rationale": "The observed set is the scored action and the benchmark is a fixed feasible set."
+    }
+  ],
+  "related_work_markdown": "With a fixed quota \\(M\\), the single-action methods in [1, 2] play one of the \\(M\\) observed choices and use the remaining observations to improve future predictions. H-INF selects one candidate from each of \\(M\\) nearly equal fixed groups using within-group bandit forecasters. It observes every candidate's reward and earns the reward of the candidate chosen by a top-layer expert forecaster [1, §§2 and 4.2]. In [2, §2.1, Algorithm 1], the forecaster uses exponential weights to draw the expert whose advice it follows and queries \\(M-1\\) other experts uniformly without replacement. The revealed outcome \\(y_t\\) lets it compute \\(\\ell(\\xi_t^h,y_t)\\in[0,1]\\) for each queried expert \\(h\\) with advice \\(\\xi_t^h\\). It incurs this loss for the followed expert. In the semi-bandit problem in [3, §§1 and 3], the observed set is itself the action. Online stochastic mirror descent selects a feasible \\(M\\)-set, observes each chosen coordinate's loss and incurs their sum.\n\nWith zero-cost additional observations and budget \\(b(t)=(M-1)t\\), [1] gives regret \\(O(\\max\\{\\sqrt{(N/M)T},\\sqrt{T\\log N}\\})\\) against the fixed arm of minimum expected cumulative loss, where loss equals one minus reward and the adversary can use past decisions. The proof gives \\(O(\\sqrt{(N/M)T}+\\sqrt{T\\log M})\\) [1, Theorem 4.1 and §4.3]. For an oblivious adversary, [2] bounds expected prediction regret against the best fixed expert in hindsight by \\(2\\sqrt{(N/M)T\\ln N}\\) [2, Theorem 1]. The set comparator in [3] minimizes expected cumulative loss over fixed feasible sets, including every \\(M\\)-set when all are feasible. Its summed-loss regret is \\(R_{\\mathrm{sum}}\\le 2\\sqrt{2MNT}\\). Dividing both learner and comparator losses by \\(M\\) preserves the minimizing set and gives \\(R_{\\mathrm{avg}}=R_{\\mathrm{sum}}/M\\le 2\\sqrt{2(N/M)T}\\) [3, journal Theorem 3.2, arXiv Theorem 4].\n\nFor \\(1<M<N\\), none of these results establishes same-run sublinear regret against both the best fixed individual choice and the best unrestricted fixed \\(M\\)-set. Theorem 1 in [2] bounds predictor regret, and the set itself is the sole action in [3]. The within-group bound in [1, §4.3, Eq. (21)] does imply a same-run guarantee against the best fixed set with one arm per group in expected cumulative loss. Adding the bounds over groups gives set regret \\(O(\\sqrt{MNT})\\) for summed losses, and dividing by \\(M\\) gives \\(O(\\sqrt{(N/M)T})\\) for averaged losses. Equation (22) separately compares the predictor to the candidate sequence of the best fixed group. At \\(M=1\\), the observed singleton and the played arm or expert coincide in [1, 2], and [3] reduces to a singleton action. At \\(M=N\\), the observed set is always the full set and its regret is zero, alongside the predictor bounds in [1, 2].\n\n[1] [Multi-armed Bandit with Additional Observations](https://alinlab.kaist.ac.kr/resource/Multi_armed_Bandit_with_Additional_Observations.pdf#page=13)  \n[2] [Prediction with Limited Advice and Multiarmed Bandits with Paid Observations](https://proceedings.mlr.press/v32/seldin14.pdf)  \n[3] [Regret in Online Combinatorial Optimization](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/01/MOR_ABL.pdf#page=1)\n",
+  "files": {
+    "report": "/Users/ilgam/my_files/study/1_asp/ai_research/tree/try_researcherOS/koi-structure/literature/aad7243b0cd51aac_20261210T143806/report.md",
+    "findings": "/Users/ilgam/my_files/study/1_asp/ai_research/tree/try_researcherOS/koi-structure/literature/aad7243b0cd51aac_20261210T143806/findings.json",
+    "similarity": "/Users/ilgam/my_files/study/1_asp/ai_research/tree/try_researcherOS/koi-structure/literature/aad7243b0cd51aac_20261210T143806/similarity.json",
+    "related_work": "/Users/ilgam/my_files/study/1_asp/ai_research/tree/try_researcherOS/koi-structure/literature/aad7243b0cd51aac_20261210T143806/related_work.md",
+    "related_work_draft": "/Users/ilgam/my_files/study/1_asp/ai_research/tree/try_researcherOS/koi-structure/literature/aad7243b0cd51aac_20261210T143806/related_work.draft.md",
+    "critique": "/Users/ilgam/my_files/study/1_asp/ai_research/tree/try_researcherOS/koi-structure/literature/aad7243b0cd51aac_20261210T143806/rw_critique.json"
+  },
+  "run_notes": [
+    "Glossary files were absent on reread: /Users/ilgam/my_files/study/1_asp/ai_research/tree/glossary.txt and /Users/ilgam/my_files/study/1_asp/ai_research/tree/try_researcherOS/koi-structure/glossary.txt. Both supplied snapshots were empty.",
+    "The ResearcherOS dispatcher opened fresh sessions for cross-judgment. Each received the findings of its assigned worker and the other workers' finding summaries, with full-text access limited to its own paper."
+  ]
+}

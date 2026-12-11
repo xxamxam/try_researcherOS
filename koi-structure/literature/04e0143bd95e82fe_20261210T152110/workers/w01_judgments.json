@@ -1,0 +1,28 @@
+{
+  "worker_id": "w01",
+  "judgments": [
+    {
+      "their_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "my_paper_title": "Multi-armed Bandit with Additional Observations",
+      "similar": true,
+      "confidence": 0.99,
+      "rationale": "The limited-advice algorithm and H-INF both play one member of a larger observed set and use inverse-probability estimates to learn from observations of unplayed alternatives. Limited advice draws extra queries uniformly and updates exponential weights. H-INF draws one candidate per group and uses a full-information learner to choose among those candidates. The paid-observation variant can skip feedback or omit the played arm, whereas Yun et al. always observe the played arm. Both benchmark a fixed alternative, and neither allocates feedback to train the alternatives themselves. [Yun et al., §§2 and 4.2](https://yung-web.github.io/home/Publication/Journal/Multi_armed_Bandit_with_Additional_Observations.pdf)"
+    },
+    {
+      "their_paper_title": "Regret in Online Combinatorial Optimization",
+      "my_paper_title": "Multi-armed Bandit with Additional Observations",
+      "similar": true,
+      "confidence": 0.86,
+      "rationale": "The shared mechanism is the semi-bandit estimator. The one-candidate-per-group draws in H-INF define an observed subset, and its within-group estimator weights each observed reward by the inverse of its inclusion probability, exactly as the combinatorial method does for observed coordinate losses. The subsequent optimization differs. Mirror descent optimizes the additive loss of the entire selected subset against the best fixed feasible subset. H-INF uses a second learner to play just one candidate and benchmarks the best fixed arm. The estimator transfers when individual feedback is available. The subset objective and guarantee do not carry over to allocating updates that change future predictions. [Yun et al., §4.2](https://yung-web.github.io/home/Publication/Journal/Multi_armed_Bandit_with_Additional_Observations.pdf)"
+    },
+    {
+      "their_paper_title": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+      "my_paper_title": "Multi-armed Bandit with Additional Observations",
+      "similar": true,
+      "confidence": 0.94,
+      "rationale": "M-LCB and KL-UCB-AO use confidence information to allocate scarce feedback to alternatives that may be left undeployed, and apply a separate confidence criterion to select one alternative to act. KL-UCB-AO uses KL bounds and cost and budget thresholds to schedule extra samples of stationary arm rewards. M-LCB ranks experts for per-round training by lower bounds that account for their learning guarantees and uses upper bounds to choose deployment. Each training observation also updates the expert and can change its future predictions. That effect is central to regret against the best fixed decision across expert classes. Yun et al. benchmark the best fixed arm. The allocation principle transfers, while the arm confidence bounds and regret guarantee require a different analysis for learning experts. [Yun et al., §§2 and 3.2](https://yung-web.github.io/home/Publication/Journal/Multi_armed_Bandit_with_Additional_Observations.pdf)"
+    }
+  ],
+  "agent_id": "agent-222462dcffb14d8d9bed5eef9fa729ad",
+  "extraction_agent_id": "agent-06d8c95be05343af8fc309c50492b28d"
+}

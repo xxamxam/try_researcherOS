@@ -1,0 +1,19 @@
+{
+  "worker_id": "w03",
+  "judgments": [
+    {
+      "their_paper_title": "Regret in Online Combinatorial Optimization",
+      "my_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "Both observe M losses per round, but OSMD samples a feasible set, pays the sum of its losses, and competes against the best fixed feasible set. Seldin et al. pay only the followed expert’s loss, compete against the best fixed expert, and sample M−1 additional experts uniformly without replacement to improve the predictor’s loss estimates."
+    },
+    {
+      "their_paper_title": "Multi-armed Bandit with Additional Observations",
+      "my_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "similar": true,
+      "confidence": 0.97,
+      "rationale": "Both play one of M observed options, incur only its loss, and use the extra feedback to compete against the best fixed single option. H-INF samples one candidate per fixed group and then selects which candidate to play using full-information INF. Seldin et al. select the played expert first using exponential weights and fill the quota uniformly without replacement. This changes how feedback is allocated and used in the update while preserving the shared mechanism of using observations beyond the played option to reduce single-option regret."
+    }
+  ]
+}

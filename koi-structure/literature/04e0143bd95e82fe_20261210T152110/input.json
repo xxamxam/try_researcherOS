@@ -1,0 +1,38 @@
+{
+  "run_id": "04e0143bd95e82fe_20261210T152110",
+  "query_hash": "04e0143bd95e82fe",
+  "question": "Expand the literature review to address the research task, taking into account the sources already in the library.",
+  "created_at": "2026-12-10T15:21:10Z",
+  "status": "staged",
+  "count": 4,
+  "papers": [
+    {
+      "title": "Regret in Online Combinatorial Optimization",
+      "url": "https://arxiv.org/abs/1204.4710",
+      "authors": "Jean-Yves Audibert, Sébastien Bubeck, Gábor Lugosi",
+      "year": 2014,
+      "abstract": ""
+    },
+    {
+      "title": "Multi-armed Bandit with Additional Observations",
+      "url": "https://doi.org/10.1145/3179416",
+      "authors": "Donggyu Yun, Alexandre Proutière, Sumyeong Ahn, Jinwoo Shin, Yung Yi",
+      "year": 2018,
+      "abstract": ""
+    },
+    {
+      "title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "url": "https://proceedings.mlr.press/v32/seldin14.html",
+      "authors": "Yevgeny Seldin, Peter Bartlett, Koby Crammer, Yasin Abbasi-Yadkori",
+      "year": 2014,
+      "abstract": ""
+    },
+    {
+      "title": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+      "url": "https://arxiv.org/abs/2510.22654",
+      "authors": "Ilgam Latypov, Alexandra Suvorikova, Alexey Kroshnin, Alexander Gasnikov, Yuriy Dorn",
+      "year": 2026,
+      "abstract": "This paper addresses the problem of sequential decision-making under learning budget constraints. Such settings naturally arise in applications like managing a portfolio of bandit or reinforcement learning (RL) algorithms. We propose a novel UCB-type algorithm, M-LCB, designed to manage a pool of $K$ self-learning experts in a stochastic environment while accounting for a limited per-round learning budget $M$. At each round, M-LCB selects one expert to make a decision and at most $M \\le K$ experts to learn. For selection, M-LCB uses confidence bounds constructed from limited prior knowledge about the experts (i.e., mild assumptions) and their observed training losses. We derive anytime regret bounds for M-LCB that scale with the individual regrets of the experts. In particular, if each expert has regret $\\tilde O(T^α)$ by round $T$, then M-LCB guarantees an overall regret of $\\tilde O\\left(\\sqrt{KT/M} + (K/M)^{1-α}T^α\\right)$ relative to the best expert in hindsight. Finally, we demonstrate the applicability of M-LCB using self-learning experts instantiated as (i) parametric models and (ii) bandit algorithms."
+    }
+  ]
+}

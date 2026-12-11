@@ -1,0 +1,28 @@
+{
+  "worker_id": "w04",
+  "judgments": [
+    {
+      "their_paper_title": "Multi-armed Bandit with Additional Observations",
+      "my_paper_title": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+      "similar": true,
+      "confidence": 0.94,
+      "rationale": "KL-UCB-AO and M-LCB both use arm- or expert-specific confidence bounds to allocate observations beyond the single deployed choice. KL-UCB-AO uses extra reward samples to learn fixed arm means under a cumulative budget and charges for those samples in regret against the best fixed arm. M-LCB uses its per-round budget to train the experts with the lowest lower bounds, then deploys a smoothed decision from the trained expert with the lowest upper bound. Its bounds account for improvement with training, and its comparator is the best fixed decision available in any expert’s class. The shared mechanism is confidence-guided allocation of additional feedback. H-INF instead uses a two-level group procedure. [M-LCB, §§2–3](https://arxiv.org/html/2510.22654v3#S3)"
+    },
+    {
+      "their_paper_title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+      "my_paper_title": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+      "similar": false,
+      "confidence": 0.98,
+      "rationale": "Both protocols can reveal the loss of a choice that was not deployed. Limited Advice uses randomized queries and inverse-probability estimates to update exponential weights against the best fixed expert on an oblivious loss sequence. The paid variant also charges for queries. M-LCB uses observed training losses and known learning-rate bounds to decide which experts to update and whose smoothed decision to deploy. These updates change the experts’ future predictions, and the benchmark is the best fixed decision available in any expert’s class. Importance weighting is a possible extension under restricted feedback, outside the analyzed M-LCB mechanism. [M-LCB, §3 and Appendix A.3](https://arxiv.org/html/2510.22654v3#S3)"
+    },
+    {
+      "their_paper_title": "Regret in Online Combinatorial Optimization",
+      "my_paper_title": "Managing Self-Learning Experts under Per-Round Budget Constraints",
+      "similar": false,
+      "confidence": 0.98,
+      "rationale": "The clearest overlap is M-LCB’s top-M extension, where a chosen subset has an additive score and individual losses are available. Online Stochastic Mirror Descent samples the subset it plays and uses inverse-inclusion estimates and a mirror descent update to compete with the best fixed feasible subset on an adversarial loss sequence. M-LCB selects its update subset directly by ranking lower confidence bounds, and under its main protocol it deploys one expert’s smoothed decision. Its updates change future advice, and even the top-M benchmark is defined using the experts’ optimal expected losses. The subset feedback transfers as a modeling idea. The estimation and optimization rules differ. [M-LCB, §§3–4.1](https://arxiv.org/html/2510.22654v3#S4.SS1)"
+    }
+  ],
+  "agent_id": "agent-9f357ce89cdc4f1d91cc10623c21f919",
+  "extraction_agent_id": "agent-cd1dbb427c9d43d19e6ac9087d075fba"
+}

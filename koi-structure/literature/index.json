@@ -1,0 +1,24 @@
+[
+  {
+    "run_id": "aad7243b0cd51aac_20261210T143806",
+    "query_hash": "aad7243b0cd51aac",
+    "question": "Compare the three selected papers in the setting of adversarial prediction with limited advice under a fixed quota \\(M\\). For each paper, state what the algorithm selects and observes, how the loss and comparator are defined, and what regret bound is proved. Cite the relevant theorem numbers or sections. If the set loss is defined as a sum, show how the bound changes when the loss is averaged over the set. Separately, determine whether any of the papers provides simultaneous regret guarantees for the predictor and the observed set along the same trajectory.",
+    "created_at": "2026-12-10T14:38:06Z",
+    "count": 3,
+    "status": "staged",
+    "cluster_backend": "cursor_chat",
+    "path": "literature/aad7243b0cd51aac_20261210T143806",
+    "report_markdown": "literature/aad7243b0cd51aac_20261210T143806/report.md"
+  },
+  {
+    "run_id": "04e0143bd95e82fe_20261210T152110",
+    "query_hash": "04e0143bd95e82fe",
+    "question": "Expand the literature review to address the research task, taking into account the sources already in the library.",
+    "created_at": "2026-12-10T15:21:10Z",
+    "count": 4,
+    "status": "staged",
+    "cluster_backend": "cursor_chat",
+    "path": "literature/04e0143bd95e82fe_20261210T152110",
+    "report_markdown": "literature/04e0143bd95e82fe_20261210T152110/report.md"
+  }
+]

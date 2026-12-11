@@ -1,0 +1,85 @@
+{
+  "backend": "researcheros",
+  "rounds": [
+    {
+      "round": 1,
+      "draft": "related_work.draft.md",
+      "critic_agent_id": "agent-43c0f29e2b5d4308b28bb8ec90c864bb",
+      "answers_question": true,
+      "score": 77,
+      "summary": "The draft directly answers the supplied interpretation of the research task. It explains M-LCB’s selection rule, uses all four staged sources and six additions in continuous prose with numbered citations, and identifies the central distinction between acquiring information about an arm and updating an expert whose future decisions can change. The main gap is that it invokes M-LCB’s top-M objective without defining the quantity its guarantee controls.",
+      "gaps": [
+        "Blocking. Define the top-M allocation comparator and distinguish its guarantee from both the realized loss of the single deployed decision and the summed reward of a combinatorial action.",
+        "The budgeted-observation and model-selection comparisons need explicit regret benchmarks and a clearer account of which mechanisms transfer under which feedback assumptions."
+      ],
+      "comments": [
+        {
+          "severity": "blocking",
+          "issue": "The semi-bandit paragraph calls [4, 6] a baseline for the top-M allocation objective but never defines that objective. Lemma 2 of [1] evaluates each selected training subset using the mean of its members’ class-optimal expected losses. It compares that mean with the mean for the best fixed M-expert subset. Dividing summed regret by M aligns the scale for equal-size subsets. The distinction between class-optimal losses and observed component outcomes still matters. [Latypov et al., §4.1](https://arxiv.org/html/2510.22654v3#S4.SS1)",
+          "fix": "State both comparators explicitly and identify the top-M theorem as a guarantee on training-subset selection. Explain that [6] gives a fixed-stochastic-reward baseline of order √(KT/M) up to logs after normalization, while [4] compares with the best feasible fixed action in hindsight under adversarial losses. [Kveton et al.](https://proceedings.mlr.press/v38/kveton15.html) · [Audibert et al.](https://arxiv.org/abs/1204.4710)"
+        },
+        {
+          "severity": "minor",
+          "issue": "The opening gets the LCB and UCB selection order and the single-deployment regret rate right. The phrase “advice available now” could refer to the expert’s current raw prediction, whereas the UCB controls the conditional expected loss of the smoothed decision. The draft also leaves implicit that the common outcome is revealed after deployment and scores every selected expert’s current prediction, including those whose advice was never deployed. [Latypov et al., §§2–4](https://arxiv.org/html/2510.22654v3#S2)",
+          "fix": "Describe the round in time order. After initialization, M-LCB selects M experts by LCB, deploys a decision smoothed over the minimum-UCB member’s prior training-round decisions, then scores and updates each selected expert using its own current prediction and the revealed outcome. Specify that each LCB targets the expert’s class optimum using its known anytime regret bound."
+        },
+        {
+          "severity": "minor",
+          "issue": "The budgeted-observation paragraph gives the correct fixed-M rates for [2, 3], but leaves their comparators implicit. The stated H-INF guarantee concerns the zero-cost adversarial fixed-budget case, with M total observations including the played arm. The bounded-in-time result in [5] assumes free side feedback at a positive frequency. The phrase “even occasional feedback” leaves that condition unclear. [Yun et al., §4](https://alinlab.kaist.ac.kr/resource/Multi_armed_Bandit_with_Additional_Observations.pdf#page=12) · [Seldin et al., §2](https://proceedings.mlr.press/v32/seldin14.pdf) · [Degenne et al.](https://proceedings.mlr.press/r16/degenne18a.html)",
+          "fix": "Name the best fixed expert in hindsight for limited advice and the best fixed arm for H-INF. Distinguish Yun et al.’s stochastic cumulative budget from the fixed per-round budget used by H-INF. Qualify the side-observation result with its positive-frequency assumption."
+        },
+        {
+          "severity": "minor",
+          "issue": "The final paragraph identifies relevant mechanisms, but the grouped citation obscures how their guarantees differ. F-LCB advances one optimizer against the best attainable function value. CORRAL sends importance-weighted feedback to every base, with a nonzero signal only for the selected base, and its guarantee requires stability under reweighting. Dann et al. assess policies against an optimal policy and adapt to the realized regret of the best base. [Dorn et al.](https://arxiv.org/html/2503.00509v2) · [Agarwal et al.](https://proceedings.mlr.press/v65/agarwal17b/agarwal17b.pdf) · [Dann et al.](https://proceedings.mlr.press/v238/dann24a/dann24a.pdf)",
+          "fix": "Keep the proposed extensions and tie each to its source. Explain that [9] supplies smoothing as a way to turn a cumulative base guarantee into a bound on the advice used for deployment. Describe [10] as motivation for adaptive allocation and identify the additional step needed for M-LCB, namely constructing valid anytime bounds for each expert under multi-update feedback. [Pacchiano et al.](https://proceedings.neurips.cc/paper_files/paper/2020/file/751d51528afe5e6f7fe95dece4ed32ba-Paper.pdf)"
+        }
+      ],
+      "pass": false,
+      "revision": {
+        "agent_id": "agent-f7357282c2c341dc9a49ac3c319837b3",
+        "addressed": [
+          "Missing top-M comparator → Defined training-subset regret using mean class-optimal expected losses against the best fixed M-expert subset. Stated that the same high-probability rate also bounds single-deployment regret, with its own comparator.",
+          "Semi-bandit comparison used incompatible objectives → Distinguished summed component outcomes from class-optimal mean losses, named the adversarial and stochastic comparators, and normalized Kveton’s bound for subsets of exactly M elements.",
+          "Deployment and feedback sequence was implicit → Specified selection by lower confidence bounds, deployment using the smallest upper bound on smoothed advice, and scoring of each selected expert’s current prediction against the shared outcome revealed after deployment. Clarified the role of empirical training loss and the adjustments for uncertainty and incomplete learning.",
+          "Budgeted-observation comparators and assumptions were underspecified → Named the limited-advice, H-INF, and stochastic side-observation comparators. Counted the played arm in H-INF’s M total observations, distinguished Yun et al.’s carryover budget, and specified the positive-frequency condition for bounded regret.",
+          "Grouped model-selection citations obscured transfer conditions → Stated F-LCB’s comparator, CORRAL’s feedback and stability requirement, the smoothing result used for deployment, and the realized-regret target of data-driven balancing. Identified what each proposed extension would need to establish under its feedback assumptions."
+        ],
+        "editorial_checks": "Kept numbered citations in the prose and restored the references. Clarified confidence bounds and omitted the tangential likelihood example."
+      }
+    },
+    {
+      "round": 2,
+      "draft": "Revised Related Work before final source-verified clarifications",
+      "critic_agent_id": "agent-b73ccd8bee914691ac5f7219ffbd4cf4",
+      "answers_question": true,
+      "score": 92,
+      "summary": "The revision directly answers the stated interpretation of the research task. It explains how M-LCB selects a training subset, deploys one smoothed decision, and updates the selected experts from shared feedback. It resolves the prior blocking comment by defining top-M regret as cumulative excess mean class-optimal loss relative to the best fixed M-expert subset. The separate deployment guarantee uses cumulative realized loss relative to T times the best class-optimal expected loss. The four selected sources and six additions are integrated into continuous survey prose, with the fixed-reward results used as benchmarks and the proposed model-selection extensions tied to their feedback requirements. [Latypov et al., §§2–4](https://arxiv.org/html/2510.22654v3#S2)",
+      "gaps": [],
+      "comments": [
+        {
+          "severity": "minor",
+          "issue": "The opening leaves the two confidence-bound corrections ambiguous. In the standard M-LCB definition, the lower bound subtracts the known anytime regret bound per update from the empirical mean. The upper bound adds a sampling concentration radius and bounds the conditional expected loss of the smoothed decision on the confidence event. [Latypov et al., §3 and Appendix C](https://arxiv.org/html/2510.22654v3#S3)",
+          "fix": "State what each bound adds or subtracts and what it bounds. Give 0 < α < 1 as the range for the single-deployment theorem."
+        },
+        {
+          "severity": "minor",
+          "issue": "The limited-advice paragraph gives the correct comparator and rate, but omits the oblivious-adversary assumption in the stated theorem. The H-INF comparator and budget are correctly described. [Seldin et al., Theorem 1](https://proceedings.mlr.press/v32/seldin14.pdf)",
+          "fix": "Qualify the limited-advice rate with 'against an oblivious adversary.'"
+        },
+        {
+          "severity": "minor",
+          "issue": "The normalization of Kveton et al.’s bound is correct. The paragraph leaves implicit that it bounds expected regret, whereas the immediately preceding M-LCB result is a high-probability guarantee. [Kveton et al., §2 and Theorem 6](https://proceedings.mlr.press/v38/kveton15.pdf)",
+          "fix": "Call it a normalized expected-regret bound. The additive term after division by M is O(K) in the review’s notation."
+        }
+      ],
+      "pass": true,
+      "final_changes": [
+        "Specified the LCB subtraction, UCB concentration radius and confidence event, and the exponent range in Theorem 1.",
+        "Stated the oblivious-adversary assumption for limited advice.",
+        "Specified expected regret and retained the explicit additive O(K) term after the CombUCB1 normalization."
+      ]
+    }
+  ],
+  "final_score": 92,
+  "passed": true
+}
