@@ -1,0 +1,56 @@
+{
+  "constant": {
+    "pairs": 12,
+    "matrix_sha256": "364e1053b0253cf89e75c90a8823c504d9eb7f262db374f156770fef8cd19722",
+    "fixed_rounds_identical": 1536,
+    "input_sha256": {
+      "constant.trajectories.json": "0ccdc62517a91d609d25ea28b96c568965f44ca2ac7b7dd631edb7d2a2d53717",
+      "constant_trajectories.json": "0dd38104047a4cce84cca36bd6772b6065c92575efabf46967ae7188eaca4eef"
+    },
+    "metrics": {
+      "delta_expert": {
+        "mean": -3.5,
+        "min": -6.0,
+        "max": -2.0,
+        "less": 12,
+        "equal": 0,
+        "greater": 0
+      },
+      "delta_set": {
+        "mean": -3.3333333333333335,
+        "min": -4.5,
+        "max": -2.0,
+        "less": 12,
+        "equal": 0,
+        "greater": 0
+      }
+    }
+  },
+  "bernoulli": {
+    "pairs": 12,
+    "matrix_sha256": "4b050b33809c04f584d550bf2731065e481de7c179ed5e017de235cc06f58139",
+    "fixed_rounds_identical": 1536,
+    "input_sha256": {
+      "bernoulli.trajectories.json": "efad81def5ef5a878eaf2d62706ff5240cfeb99abf7b52302a4e67bac2a5562e",
+      "bernoulli_trajectories.json": "9f1469ba3b457564f9155ea139fedb970d2eab954e3072fc183dc4c8cda69bb7"
+    },
+    "metrics": {
+      "delta_expert": {
+        "mean": -1.8333333333333333,
+        "min": -8.0,
+        "max": 5.0,
+        "less": 9,
+        "equal": 0,
+        "greater": 3
+      },
+      "delta_set": {
+        "mean": -2.7916666666666665,
+        "min": -7.0,
+        "max": 1.5,
+        "less": 11,
+        "equal": 0,
+        "greater": 1
+      }
+    }
+  }
+}

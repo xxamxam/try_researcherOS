@@ -1,0 +1,9 @@
+# Phase protocol fixed before the five-variant run
+
+Each Joint FTRL round has the ordered successful events `step`, `probabilities`, `action`, `observations`, `update_started`, `update_succeeded`. The fixed step is recorded for every round even though it is initialized once. Probability calculation includes weight evaluation and capped marginal construction. The action event follows joint sampling. Observations follow the environment step. Update starts immediately before the call that consumes feedback and its stored inclusion probabilities; success follows its return.
+
+LimitedAdvice and H-INF have `action`, `observations`, `update_started`, `update_succeeded` in that order. The expected event list is reconstructed from the algorithm, horizon, failure round and independently recorded failure operation. Missing, duplicate, extra or unordered events fail the audit.
+
+The anticipated numerical failures are: nonpositive or nonfinite weight during `probabilities` (the step event exists, the probability event does not); nonfinite importance-weighted loss estimate during `update_started`; and nonfinite accumulated estimate during `update_started`. The latter two have action, observation and update-start events, but no successful update. All unrecognized exceptions abort the run. Synthetic failures at `probabilities` and `update_started` follow the same processing path.
+
+Each recorded step is checked against its formula; each completed probability calculation against bounds, compatibility and sums; each action against set size, membership and H-INF groups; each observation against the loss matrix and both independently recomputed regrets; and each started Joint FTRL update against the sampled inclusion vector. Status, ordered phases, array lengths and finite values are checked before the completion mask is constructed. Exact per-round keys are checked against the reconstructed expected keys.

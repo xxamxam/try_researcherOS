@@ -1,0 +1,52 @@
+2026-12-11T00:25:48.788777+00:00 constant: starting; matrix SHA-256 364e1053b0253cf89e75c90a8823c504d9eb7f262db374f156770fef8cd19722
+constant seed=00 fixed: 128/128 ok
+constant seed=00 adaptive: 128/128 ok
+constant seed=01 fixed: 128/128 ok
+constant seed=01 adaptive: 128/128 ok
+constant seed=02 fixed: 128/128 ok
+constant seed=02 adaptive: 128/128 ok
+constant seed=03 fixed: 128/128 ok
+constant seed=03 adaptive: 128/128 ok
+constant seed=04 fixed: 128/128 ok
+constant seed=04 adaptive: 128/128 ok
+constant seed=05 fixed: 128/128 ok
+constant seed=05 adaptive: 128/128 ok
+constant seed=06 fixed: 128/128 ok
+constant seed=06 adaptive: 128/128 ok
+constant seed=07 fixed: 128/128 ok
+constant seed=07 adaptive: 128/128 ok
+constant seed=08 fixed: 128/128 ok
+constant seed=08 adaptive: 128/128 ok
+constant seed=09 fixed: 128/128 ok
+constant seed=09 adaptive: 128/128 ok
+constant seed=10 fixed: 128/128 ok
+constant seed=10 adaptive: 128/128 ok
+constant seed=11 fixed: 128/128 ok
+constant seed=11 adaptive: 128/128 ok
+2026-12-11T00:25:49.816440+00:00 constant: saved 12/12 full pairs, 0 trajectory errors
+2026-12-11T00:26:30.170496+00:00 bernoulli: starting; matrix SHA-256 4b050b33809c04f584d550bf2731065e481de7c179ed5e017de235cc06f58139
+bernoulli seed=00 fixed: 128/128 ok
+bernoulli seed=00 adaptive: 128/128 ok
+bernoulli seed=01 fixed: 128/128 ok
+bernoulli seed=01 adaptive: 128/128 ok
+bernoulli seed=02 fixed: 128/128 ok
+bernoulli seed=02 adaptive: 128/128 ok
+bernoulli seed=03 fixed: 128/128 ok
+bernoulli seed=03 adaptive: 128/128 ok
+bernoulli seed=04 fixed: 128/128 ok
+bernoulli seed=04 adaptive: 128/128 ok
+bernoulli seed=05 fixed: 128/128 ok
+bernoulli seed=05 adaptive: 128/128 ok
+bernoulli seed=06 fixed: 128/128 ok
+bernoulli seed=06 adaptive: 128/128 ok
+bernoulli seed=07 fixed: 128/128 ok
+bernoulli seed=07 adaptive: 128/128 ok
+bernoulli seed=08 fixed: 128/128 ok
+bernoulli seed=08 adaptive: 128/128 ok
+bernoulli seed=09 fixed: 128/128 ok
+bernoulli seed=09 adaptive: 128/128 ok
+bernoulli seed=10 fixed: 128/128 ok
+bernoulli seed=10 adaptive: 128/128 ok
+bernoulli seed=11 fixed: 128/128 ok
+bernoulli seed=11 adaptive: 128/128 ok
+2026-12-11T00:26:31.212544+00:00 bernoulli: saved 12/12 full pairs, 0 trajectory errors

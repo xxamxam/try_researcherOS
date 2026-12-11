@@ -1,0 +1,45 @@
+{
+  "scenario": "bernoulli",
+  "pair_groups": [
+    {
+      "scope": "full",
+      "pairs": 12,
+      "rounds": 128,
+      "metrics": {
+        "fixed_expert": {
+          "mean": 13.75,
+          "min": 7.0,
+          "max": 22.0
+        },
+        "adaptive_expert": {
+          "mean": 8.333333333333334,
+          "min": 5.0,
+          "max": 12.0
+        },
+        "delta_expert": {
+          "mean": -5.416666666666667,
+          "min": -17.0,
+          "max": 0.0
+        },
+        "fixed_set": {
+          "mean": 11.208333333333334,
+          "min": 8.5,
+          "max": 15.0
+        },
+        "adaptive_set": {
+          "mean": 5.916666666666667,
+          "min": 3.5,
+          "max": 8.5
+        },
+        "delta_set": {
+          "mean": -5.291666666666667,
+          "min": -7.5,
+          "max": -1.5
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "matrix_file": "bernoulli.matrix.json",
+  "matrix_sha256": "4b050b33809c04f584d550bf2731065e481de7c179ed5e017de235cc06f58139"
+}

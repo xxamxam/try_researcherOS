@@ -1,0 +1,9 @@
+{
+  "statuses": "identical",
+  "trajectories_and_masks": "identical including NaN",
+  "run_logs_decompressed": "byte-identical",
+  "replicate_logs": 608,
+  "attempts": 3040,
+  "violations": 0,
+  "note": "Independent verification of the first run therefore covers identical repeated data."
+}

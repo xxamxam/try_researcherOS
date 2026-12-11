@@ -1,0 +1,520 @@
+{
+  "same_group": {
+    "attempts": 320,
+    "matched": 62,
+    "events": {
+      "fixed": {
+        "step": 16384,
+        "probabilities": 16384,
+        "action": 16384,
+        "observations": 16384,
+        "update_started": 16384,
+        "update_succeeded": 16384
+      },
+      "time": {
+        "step": 16384,
+        "probabilities": 16384,
+        "action": 16384,
+        "observations": 16384,
+        "update_started": 16384,
+        "update_succeeded": 16384
+      },
+      "adaptive": {
+        "step": 16131,
+        "probabilities": 16129,
+        "action": 16129,
+        "observations": 16129,
+        "update_started": 16129,
+        "update_succeeded": 16129
+      },
+      "limited": {
+        "action": 16384,
+        "observations": 16384,
+        "update_started": 16384,
+        "update_succeeded": 16384
+      },
+      "hinf": {
+        "action": 16384,
+        "observations": 16384,
+        "update_started": 16384,
+        "update_succeeded": 16384
+      }
+    },
+    "checks": {
+      "fixed": {
+        "step": 16384,
+        "probabilities": 16384,
+        "action": 16384,
+        "observations": 16384,
+        "update_q": 16384
+      },
+      "time": {
+        "step": 16384,
+        "probabilities": 16384,
+        "action": 16384,
+        "observations": 16384,
+        "update_q": 16384
+      },
+      "adaptive": {
+        "step": 16131,
+        "probabilities": 16129,
+        "action": 16129,
+        "observations": 16129,
+        "update_q": 16129
+      },
+      "limited": {
+        "action": 16384,
+        "observations": 16384
+      },
+      "hinf": {
+        "action": 16384,
+        "observations": 16384
+      }
+    },
+    "violations": 0
+  },
+  "split_groups": {
+    "attempts": 320,
+    "matched": 64,
+    "events": {
+      "fixed": {
+        "step": 16384,
+        "probabilities": 16384,
+        "action": 16384,
+        "observations": 16384,
+        "update_started": 16384,
+        "update_succeeded": 16384
+      },
+      "time": {
+        "step": 16384,
+        "probabilities": 16384,
+        "action": 16384,
+        "observations": 16384,
+        "update_started": 16384,
+        "update_succeeded": 16384
+      },
+      "adaptive": {
+        "step": 16384,
+        "probabilities": 16384,
+        "action": 16384,
+        "observations": 16384,
+        "update_started": 16384,
+        "update_succeeded": 16384
+      },
+      "limited": {
+        "action": 16384,
+        "observations": 16384,
+        "update_started": 16384,
+        "update_succeeded": 16384
+      },
+      "hinf": {
+        "action": 16384,
+        "observations": 16384,
+        "update_started": 16384,
+        "update_succeeded": 16384
+      }
+    },
+    "checks": {
+      "fixed": {
+        "step": 16384,
+        "probabilities": 16384,
+        "action": 16384,
+        "observations": 16384,
+        "update_q": 16384
+      },
+      "time": {
+        "step": 16384,
+        "probabilities": 16384,
+        "action": 16384,
+        "observations": 16384,
+        "update_q": 16384
+      },
+      "adaptive": {
+        "step": 16384,
+        "probabilities": 16384,
+        "action": 16384,
+        "observations": 16384,
+        "update_q": 16384
+      },
+      "limited": {
+        "action": 16384,
+        "observations": 16384
+      },
+      "hinf": {
+        "action": 16384,
+        "observations": 16384
+      }
+    },
+    "violations": 0
+  },
+  "switch": {
+    "attempts": 480,
+    "matched": 95,
+    "events": {
+      "fixed": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "time": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "adaptive": {
+        "step": 49135,
+        "probabilities": 49134,
+        "action": 49134,
+        "observations": 49134,
+        "update_started": 49134,
+        "update_succeeded": 49134
+      },
+      "limited": {
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "hinf": {
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      }
+    },
+    "checks": {
+      "fixed": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "time": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "adaptive": {
+        "step": 49135,
+        "probabilities": 49134,
+        "action": 49134,
+        "observations": 49134,
+        "update_q": 49134
+      },
+      "limited": {
+        "action": 49152,
+        "observations": 49152
+      },
+      "hinf": {
+        "action": 49152,
+        "observations": 49152
+      }
+    },
+    "violations": 0
+  },
+  "stationary_m1": {
+    "attempts": 480,
+    "matched": 95,
+    "events": {
+      "fixed": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "time": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "adaptive": {
+        "step": 48658,
+        "probabilities": 48657,
+        "action": 48657,
+        "observations": 48657,
+        "update_started": 48657,
+        "update_succeeded": 48657
+      },
+      "limited": {
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "hinf": {
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      }
+    },
+    "checks": {
+      "fixed": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "time": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "adaptive": {
+        "step": 48658,
+        "probabilities": 48657,
+        "action": 48657,
+        "observations": 48657,
+        "update_q": 48657
+      },
+      "limited": {
+        "action": 49152,
+        "observations": 49152
+      },
+      "hinf": {
+        "action": 49152,
+        "observations": 49152
+      }
+    },
+    "violations": 0
+  },
+  "stationary_m2": {
+    "attempts": 480,
+    "matched": 96,
+    "events": {
+      "fixed": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "time": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "adaptive": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "limited": {
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "hinf": {
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      }
+    },
+    "checks": {
+      "fixed": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "time": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "adaptive": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "limited": {
+        "action": 49152,
+        "observations": 49152
+      },
+      "hinf": {
+        "action": 49152,
+        "observations": 49152
+      }
+    },
+    "violations": 0
+  },
+  "stationary_m4": {
+    "attempts": 480,
+    "matched": 95,
+    "events": {
+      "fixed": {
+        "step": 49060,
+        "probabilities": 49059,
+        "action": 49059,
+        "observations": 49059,
+        "update_started": 49059,
+        "update_succeeded": 49059
+      },
+      "time": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "adaptive": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "limited": {
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "hinf": {
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      }
+    },
+    "checks": {
+      "fixed": {
+        "step": 49060,
+        "probabilities": 49059,
+        "action": 49059,
+        "observations": 49059,
+        "update_q": 49059
+      },
+      "time": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "adaptive": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "limited": {
+        "action": 49152,
+        "observations": 49152
+      },
+      "hinf": {
+        "action": 49152,
+        "observations": 49152
+      }
+    },
+    "violations": 0
+  },
+  "stationary_m8": {
+    "attempts": 480,
+    "matched": 96,
+    "events": {
+      "fixed": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "time": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "adaptive": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "limited": {
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      },
+      "hinf": {
+        "action": 49152,
+        "observations": 49152,
+        "update_started": 49152,
+        "update_succeeded": 49152
+      }
+    },
+    "checks": {
+      "fixed": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "time": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "adaptive": {
+        "step": 49152,
+        "probabilities": 49152,
+        "action": 49152,
+        "observations": 49152,
+        "update_q": 49152
+      },
+      "limited": {
+        "action": 49152,
+        "observations": 49152
+      },
+      "hinf": {
+        "action": 49152,
+        "observations": 49152
+      }
+    },
+    "violations": 0
+  }
+}

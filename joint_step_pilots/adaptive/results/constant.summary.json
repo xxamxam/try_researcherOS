@@ -1,0 +1,45 @@
+{
+  "scenario": "constant",
+  "pair_groups": [
+    {
+      "scope": "full",
+      "pairs": 12,
+      "rounds": 128,
+      "metrics": {
+        "fixed_expert": {
+          "mean": 11.75,
+          "min": 8.0,
+          "max": 14.0
+        },
+        "adaptive_expert": {
+          "mean": 2.8333333333333335,
+          "min": 0.0,
+          "max": 5.0
+        },
+        "delta_expert": {
+          "mean": -8.916666666666666,
+          "min": -11.0,
+          "max": -7.0
+        },
+        "fixed_set": {
+          "mean": 11.375,
+          "min": 11.0,
+          "max": 11.5
+        },
+        "adaptive_set": {
+          "mean": 3.0416666666666665,
+          "min": 3.0,
+          "max": 3.5
+        },
+        "delta_set": {
+          "mean": -8.333333333333334,
+          "min": -8.5,
+          "max": -8.0
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "matrix_file": "constant.matrix.json",
+  "matrix_sha256": "364e1053b0253cf89e75c90a8823c504d9eb7f262db374f156770fef8cd19722"
+}

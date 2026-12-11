@@ -1,0 +1,33 @@
+{
+  "tolerance": 1e-10,
+  "checks": [
+    {
+      "rule": "time",
+      "scenario": "constant",
+      "runs": 12,
+      "rounds": 1536,
+      "violations": 0
+    },
+    {
+      "rule": "time",
+      "scenario": "bernoulli",
+      "runs": 12,
+      "rounds": 1536,
+      "violations": 0
+    },
+    {
+      "rule": "adaptive",
+      "scenario": "constant",
+      "runs": 12,
+      "rounds": 1536,
+      "violations": 0
+    },
+    {
+      "rule": "adaptive",
+      "scenario": "bernoulli",
+      "runs": 12,
+      "rounds": 1536,
+      "violations": 0
+    }
+  ]
+}

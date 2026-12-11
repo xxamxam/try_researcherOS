@@ -1,0 +1,24 @@
+test_comparator_ties_are_resolved_by_expert_index (test_fixed_loss.FixedLossTests.test_comparator_ties_are_resolved_by_expert_index) ... ok
+test_feedback_and_regrets_match_the_card_for_each_quota (test_fixed_loss.FixedLossTests.test_feedback_and_regrets_match_the_card_for_each_quota) ... ok
+test_invalid_action_leaves_first_round_available (test_fixed_loss.FixedLossTests.test_invalid_action_leaves_first_round_available) ... ok
+test_rejects_invalid_matrix_or_quota (test_fixed_loss.FixedLossTests.test_rejects_invalid_matrix_or_quota) ... ok
+test_1_two_rounds_use_one_fixed_step_and_loss_vector (test_joint_ftrl.JointFTRLTests.test_1_two_rounds_use_one_fixed_step_and_loss_vector) ... ok
+test_2_capped_solution_and_exact_sampling_marginals (test_joint_ftrl.JointFTRLTests.test_2_capped_solution_and_exact_sampling_marginals) ... ok
+test_3_observe_only_selected_losses_and_score_both_regrets (test_joint_ftrl.JointFTRLTests.test_3_observe_only_selected_losses_and_score_both_regrets) ... ok
+test_4_single_observation (test_joint_ftrl.JointFTRLTests.test_4_single_observation) ... ok
+test_5_full_observation_and_one_expert (test_joint_ftrl.JointFTRLTests.test_5_full_observation_and_one_expert) ... ok
+test_6_valid_zero_is_never_observed_or_divided_by (test_joint_ftrl.JointFTRLTests.test_6_valid_zero_is_never_observed_or_divided_by) ... ok
+test_7_incompatible_marginals_rejected_before_sampling (test_joint_ftrl.JointFTRLTests.test_7_incompatible_marginals_rejected_before_sampling) ... ok
+test_8_underflow_fails_before_sampling_without_state_change (test_joint_ftrl.JointFTRLTests.test_8_underflow_fails_before_sampling_without_state_change) ... ok
+test_9_subnormal_probability_stays_positive_until_division (test_joint_ftrl.JointFTRLTests.test_9_subnormal_probability_stays_positive_until_division) ... ok
+test_integration_replays_and_rejects_invalid_feedback_without_updating (test_joint_ftrl.JointFTRLTests.test_integration_replays_and_rejects_invalid_feedback_without_updating) ... ok
+test_joint_sampler_rejects_bad_quota_and_bad_sum (test_joint_ftrl.JointFTRLTests.test_joint_sampler_rejects_bad_quota_and_bad_sum) ... ok
+test_six_edge_cycle_at_below_and_on_the_threshold (test_joint_ftrl.JointFTRLTests.test_six_edge_cycle_at_below_and_on_the_threshold) ... ok
+test_exact_marginals_on_initial_round (test_time_step.TimeStepTests.test_exact_marginals_on_initial_round) ... ok
+test_predictable_shared_rate_and_observed_updates (test_time_step.TimeStepTests.test_predictable_shared_rate_and_observed_updates) ... ok
+test_single_expert (test_time_step.TimeStepTests.test_single_expert) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.095s
+
+OK

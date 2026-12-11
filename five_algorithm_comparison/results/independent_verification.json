@@ -1,0 +1,29 @@
+{
+  "reviewer_agent_id": "agent-54caa9955afa4cb3af306cf038a96ae5",
+  "attempts": 3040,
+  "replicate_logs": 608,
+  "rounds_with_observations": 1391779,
+  "observed_losses": 4504187,
+  "regret_values": 2783558,
+  "nan_values": 1722,
+  "endpoint_rows": 210,
+  "prefix_rows": 20,
+  "max_endpoint_error": 2.85e-14,
+  "max_prefix_error": 1.28e-13,
+  "curve_means": 40,
+  "curve_interval_bounds": 30720,
+  "quota_points": 40,
+  "quota_interval_bounds": 80,
+  "max_pdf_coordinate_error": 8e-07,
+  "status": "passed; original source hashes later reconstructed and verified",
+  "scenario_rounds": {
+    "same_group": 81665,
+    "split_groups": 81920,
+    "switch": 245742,
+    "stationary_m1": 245265,
+    "stationary_m2": 245760,
+    "stationary_m4": 245667,
+    "stationary_m8": 245760
+  },
+  "independence": "Reviewer independently recalculated from saved logs and matrices without audit.py or summary.py."
+}

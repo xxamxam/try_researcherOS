@@ -1,0 +1,158 @@
+{
+  "constant": {
+    "full_pairs": {
+      "n": 12,
+      "fixed_predictor_regret": {
+        "mean": 11.75,
+        "min": 8.0,
+        "max": 14.0
+      },
+      "fixed_set_regret": {
+        "mean": 11.375,
+        "min": 11.0,
+        "max": 11.5
+      },
+      "time_predictor_regret": {
+        "mean": 6.333333333333333,
+        "min": 4.0,
+        "max": 9.0
+      },
+      "time_set_regret": {
+        "mean": 6.375,
+        "min": 5.0,
+        "max": 7.5
+      },
+      "delta_predictor_regret": {
+        "mean": -5.416666666666667,
+        "min": -8.0,
+        "max": -1.0
+      },
+      "delta_set_regret": {
+        "mean": -5.0,
+        "min": -6.5,
+        "max": -3.5
+      }
+    },
+    "all_common_prefixes": {
+      "n": 12,
+      "fixed_predictor_regret": {
+        "mean": 11.75,
+        "min": 8.0,
+        "max": 14.0
+      },
+      "fixed_set_regret": {
+        "mean": 11.375,
+        "min": 11.0,
+        "max": 11.5
+      },
+      "time_predictor_regret": {
+        "mean": 6.333333333333333,
+        "min": 4.0,
+        "max": 9.0
+      },
+      "time_set_regret": {
+        "mean": 6.375,
+        "min": 5.0,
+        "max": 7.5
+      },
+      "delta_predictor_regret": {
+        "mean": -5.416666666666667,
+        "min": -8.0,
+        "max": -1.0
+      },
+      "delta_set_regret": {
+        "mean": -5.0,
+        "min": -6.5,
+        "max": -3.5
+      }
+    },
+    "fixed_completed": 12,
+    "time_completed": 12,
+    "marginal_rounds_checked": 3072,
+    "validated_actions": 3072,
+    "best_predictor": 0,
+    "best_set": [
+      0,
+      1
+    ],
+    "errors": []
+  },
+  "bernoulli": {
+    "full_pairs": {
+      "n": 12,
+      "fixed_predictor_regret": {
+        "mean": 13.75,
+        "min": 7.0,
+        "max": 22.0
+      },
+      "fixed_set_regret": {
+        "mean": 11.208333333333334,
+        "min": 8.5,
+        "max": 15.0
+      },
+      "time_predictor_regret": {
+        "mean": 10.166666666666666,
+        "min": 2.0,
+        "max": 20.0
+      },
+      "time_set_regret": {
+        "mean": 8.708333333333334,
+        "min": 6.0,
+        "max": 13.0
+      },
+      "delta_predictor_regret": {
+        "mean": -3.5833333333333335,
+        "min": -15.0,
+        "max": 5.0
+      },
+      "delta_set_regret": {
+        "mean": -2.5,
+        "min": -5.0,
+        "max": 3.5
+      }
+    },
+    "all_common_prefixes": {
+      "n": 12,
+      "fixed_predictor_regret": {
+        "mean": 13.75,
+        "min": 7.0,
+        "max": 22.0
+      },
+      "fixed_set_regret": {
+        "mean": 11.208333333333334,
+        "min": 8.5,
+        "max": 15.0
+      },
+      "time_predictor_regret": {
+        "mean": 10.166666666666666,
+        "min": 2.0,
+        "max": 20.0
+      },
+      "time_set_regret": {
+        "mean": 8.708333333333334,
+        "min": 6.0,
+        "max": 13.0
+      },
+      "delta_predictor_regret": {
+        "mean": -3.5833333333333335,
+        "min": -15.0,
+        "max": 5.0
+      },
+      "delta_set_regret": {
+        "mean": -2.5,
+        "min": -5.0,
+        "max": 3.5
+      }
+    },
+    "fixed_completed": 12,
+    "time_completed": 12,
+    "marginal_rounds_checked": 3072,
+    "validated_actions": 3072,
+    "best_predictor": 0,
+    "best_set": [
+      0,
+      1
+    ],
+    "errors": []
+  }
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "scenario": "same_group",
+    "attempts": 192,
+    "rounds": 49152,
+    "matched": 64,
+    "failures": [],
+    "violations": 0
+  },
+  {
+    "scenario": "split_groups",
+    "attempts": 192,
+    "rounds": 49152,
+    "matched": 64,
+    "failures": [],
+    "violations": 0
+  },
+  {
+    "scenario": "switch",
+    "attempts": 288,
+    "rounds": 147456,
+    "matched": 96,
+    "failures": [],
+    "violations": 0
+  },
+  {
+    "scenario": "stationary_m1",
+    "attempts": 288,
+    "rounds": 147456,
+    "matched": 96,
+    "failures": [],
+    "violations": 0
+  },
+  {
+    "scenario": "stationary_m2",
+    "attempts": 288,
+    "rounds": 147456,
+    "matched": 96,
+    "failures": [],
+    "violations": 0
+  },
+  {
+    "scenario": "stationary_m4",
+    "attempts": 288,
+    "rounds": 147363,
+    "matched": 95,
+    "failures": [
+      {
+        "seed": 94,
+        "variant": "fixed",
+        "round": 420,
+        "phase": "probabilities",
+        "reason": "weight must be positive and finite",
+        "expert": 7
+      }
+    ],
+    "violations": 0
+  },
+  {
+    "scenario": "stationary_m8",
+    "attempts": 288,
+    "rounds": 147456,
+    "matched": 96,
+    "failures": [],
+    "violations": 0
+  }
+]

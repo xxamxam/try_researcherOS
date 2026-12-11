@@ -1,0 +1,52 @@
+{
+  "python_version": "3.12.7",
+  "command": "python3 run_pilot.py --out results",
+  "K": 4,
+  "M": 2,
+  "T": 128,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "rng": "random.Random (MT19937)",
+  "matrix_seed": 12345,
+  "bernoulli_probabilities": [
+    0.1,
+    0.2,
+    0.7,
+    0.8
+  ],
+  "code_sha256": {
+    "run_pilot.py": "76a7327159ef99099802580a9f8179365bfa27233b9ee619fd16feb97a0486a0",
+    "baseline/compare_regrets.py": "8ef4fc3d8e92216a4ec7bd8256a19a75636f1bc175da5a7cf63b1cde89157fe9",
+    "baseline/fixed_loss.py": "1f57df771499f7f88dc9bb79b510678cf1015c0dfe98128c88a306944a4ab166",
+    "baseline/h_inf.py": "a14978779f32d3dedaf9458399ef12d751204554da6f6b8fe4588bea87384f03",
+    "baseline/joint_ftrl.py": "f2b964ff733ed707943d28def48098291e34914db2fac096ff40030f32f29be8",
+    "baseline/limited_advice.py": "ac90080fbfa0065ed3617d04ffe58dff3e2229d491f58eea7fa7f51209ec5323",
+    "baseline/test_fixed_loss.py": "868fe43ebef2fffda16569bbb1a45c37eb067e93a68a098e6246cb3ceb000174",
+    "baseline/test_h_inf.py": "6ad6068e13043608eac1daad52f280440ef158319f9cd7acf782a04e5047b122",
+    "baseline/test_joint_ftrl.py": "c5aa3255b76182a5b070d697ccd0c27a711921d4b93c5e07c12659fbe766fbd9",
+    "baseline/test_limited_advice.py": "c44906819349f004fad2d99e636c9b7fc86192143656bc0cbed007a9c3fc1e92",
+    "baseline/test_time_step.py": "44e8c9215217c9029c773deba2204b0ce69d4d03fe83d922f95ed8392b4f0903"
+  },
+  "matrices": {
+    "constant": {
+      "file": "constant_matrix.json",
+      "sha256": "364e1053b0253cf89e75c90a8823c504d9eb7f262db374f156770fef8cd19722"
+    },
+    "bernoulli": {
+      "file": "bernoulli_matrix.json",
+      "sha256": "4b050b33809c04f584d550bf2731065e481de7c179ed5e017de235cc06f58139"
+    }
+  }
+}
